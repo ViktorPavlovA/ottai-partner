@@ -1,0 +1,389 @@
+[ @file = "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Graphics,1,14,22]; ]
+import Toybox.Graphics;
+[ @file = "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [WatchUi,2,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [Application,3,14,25]; @symbol_importdef<2> = [Storage,3,26,33]; ]
+import Toybox.Application.Storage;
+[ @file = "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [Lang,4,14,18]; ]
+import Toybox.Lang;
+[ @file = "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc"; @line = 5; @symbol_importdef<0> = [Toybox,5,7,13]; @symbol_importdef<1> = [Time,5,14,18]; ]
+import Toybox.Time;
+[ @file = "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc"; @line = 6; @symbol_importdef<0> = [Toybox,6,7,13]; @symbol_importdef<1> = [Time,6,14,18]; @symbol_importdef<2> = [Gregorian,6,19,28]; ]
+import Toybox.Time.Gregorian;
+[ @file = "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc"; @line = 8; @symbol_classdef = [glucoseWidgetView,8,6,23]; @symbol_extends<0> = [WatchUi,8,32,39]; @symbol_extends<1> = [View,8,40,44]; ]
+class glucoseWidgetView extends WatchUi.View {
+    [ @file = "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc"; @line = 8; ]
+    <init> {
+    }
+    [ @file = "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc"; @line = 8; ]
+    static
+    <init> {
+    }
+    [ @file = "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc"; @line = 10; @symbol_functiondef = [initialize,10,13,23]; ]
+    function initialize() as Void {
+_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_10_26_12_4_start:
+[ "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" 11 8 ]
+        symbol [ View %tmp.2 11 8 12 ];
+        %tmp.2 = getv ? :View;
+        symbol [ initialize %tmp.3 11 13 23 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_10_26_12_4_stop:
+    }
+    [ @file = "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc"; @line = 14; @symbol_functiondef = [onUpdate,14,13,21]; @symbol_param<0> = [dc,14,22,24]; @symbol_param<0>_type<0> = [Dc,14,28,30]; ]
+    function onUpdate(dc as Dc) as Void {
+_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_14_40_51_4_start:
+[ "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" 15 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 15 8 10 ];
+        symbol [ setColor %tmp.2 15 11 19 ];
+        %tmp.2 = getv function %tmp.1 :setColor;
+        symbol [ Graphics %tmp.3 15 20 28 ];
+        %tmp.3 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.4 15 29 40 ];
+        %tmp.4 = getv %tmp.3 :COLOR_WHITE;
+        symbol [ Graphics %tmp.5 15 42 50 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.6 15 51 62 ];
+        %tmp.6 = getv %tmp.5 :COLOR_BLACK;
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
+[ "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" 16 8 ]
+        %tmp.7 = lgetv %dc;
+        symbol [ dc %tmp.7 16 8 10 ];
+        symbol [ clear %tmp.8 16 11 16 ];
+        %tmp.8 = getv function %tmp.7 :clear;
+        invoke %tmp.7 %tmp.8();
+[ "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" 18 8 ]
+        [ "_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_14_40_51_4_start" "_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_14_40_51_4_stop" ]
+        %glucoseValue.1 = local;
+        symbol [ glucoseValue %glucoseValue.1 18 12 24 ];
+        symbol [ Storage %tmp.9 18 27 34 ];
+        %tmp.9 = getm $.Toybox.Application.Storage;
+        symbol [ getValue %tmp.10 18 35 43 ];
+        %tmp.10 = getv function %tmp.9 :getValue;
+        %tmp.11 = "glucose";
+        %tmp.12 = invoke %tmp.9 %tmp.10(%tmp.11);
+        lputv %glucoseValue.1 %tmp.12;
+        symbol [ glucoseValue %glucoseValue.1 18 12 24 ];
+[ "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" 19 8 ]
+        [ "_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_14_40_51_4_start" "_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_14_40_51_4_stop" ]
+        %glucose.2 = local;
+        symbol [ glucose %glucose.2 19 12 19 ];
+_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_19_22_19_70_begin:
+        %tmp.13 = lgetv %glucoseValue.1;
+        symbol [ glucoseValue %tmp.13 19 22 34 ];
+        %tmp.14 = null;
+        %tmp.15 = ne %tmp.13 %tmp.14;
+        bf %tmp.15 @_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_19_22_19_70_else_false;
+_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_19_22_19_70_true:
+        %tmp.16 = lgetv %glucoseValue.1;
+        symbol [ glucoseValue %tmp.16 19 45 57 ];
+        %tmp.17 = as %tmp.16 { (!Null) };
+        %tmp.18 = as %tmp.17 String;
+        symbol [ String %tmp.18 19 61 67 ];
+        push %tmp.18;
+        goto @_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_19_22_19_70_end;
+_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_19_22_19_70_else_false:
+        %tmp.19 = "--";
+        push %tmp.19;
+_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_19_22_19_70_end:
+        %tmp.20 = phi [%tmp.15 @_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_19_22_19_70_begin] [%tmp.18 @_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_19_22_19_70_true] [%tmp.19 @_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_19_22_19_70_else_false] [%tmp.20 @_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_19_22_19_70_end];
+        lputv %glucose.2 %tmp.20;
+        symbol [ glucose %glucose.2 19 12 19 ];
+[ "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" 21 8 ]
+        [ "_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_14_40_51_4_start" "_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_14_40_51_4_stop" ]
+        %lastUpdateValue.3 = local;
+        symbol [ lastUpdateValue %lastUpdateValue.3 21 12 27 ];
+        symbol [ Storage %tmp.21 21 30 37 ];
+        %tmp.21 = getm $.Toybox.Application.Storage;
+        symbol [ getValue %tmp.22 21 38 46 ];
+        %tmp.22 = getv function %tmp.21 :getValue;
+        %tmp.23 = "lastUpdate";
+        %tmp.24 = invoke %tmp.21 %tmp.22(%tmp.23);
+        lputv %lastUpdateValue.3 %tmp.24;
+        symbol [ lastUpdateValue %lastUpdateValue.3 21 12 27 ];
+[ "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" 22 8 ]
+        [ "_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_14_40_51_4_start" "_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_14_40_51_4_stop" ]
+        %lastUpdateTs.4 = local;
+        symbol [ lastUpdateTs %lastUpdateTs.4 22 12 24 ];
+_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_22_27_22_81_begin:
+        %tmp.25 = lgetv %lastUpdateValue.3;
+        symbol [ lastUpdateValue %tmp.25 22 27 42 ];
+        %tmp.26 = null;
+        %tmp.27 = ne %tmp.25 %tmp.26;
+        bf %tmp.27 @_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_22_27_22_81_else_false;
+_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_22_27_22_81_true:
+        %tmp.28 = lgetv %lastUpdateValue.3;
+        symbol [ lastUpdateValue %tmp.28 22 53 68 ];
+        %tmp.29 = as %tmp.28 { (!Null) };
+        %tmp.30 = as %tmp.29 Number;
+        symbol [ Number %tmp.30 22 72 78 ];
+        push %tmp.30;
+        goto @_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_22_27_22_81_end;
+_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_22_27_22_81_else_false:
+        %tmp.31 = null;
+        push %tmp.31;
+_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_22_27_22_81_end:
+        %tmp.32 = phi [%tmp.27 @_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_22_27_22_81_begin] [%tmp.30 @_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_22_27_22_81_true] [%tmp.31 @_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_22_27_22_81_else_false] [%tmp.32 @_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_22_27_22_81_end];
+        lputv %lastUpdateTs.4 %tmp.32;
+        symbol [ lastUpdateTs %lastUpdateTs.4 22 12 24 ];
+[ "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" 24 8 ]
+        [ "_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_14_40_51_4_start" "_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_14_40_51_4_stop" ]
+        %width.5 = local;
+        symbol [ width %width.5 24 12 17 ];
+        %tmp.33 = lgetv %dc;
+        symbol [ dc %tmp.33 24 20 22 ];
+        symbol [ getWidth %tmp.34 24 23 31 ];
+        %tmp.34 = getv function %tmp.33 :getWidth;
+        %tmp.35 = invoke %tmp.33 %tmp.34();
+        lputv %width.5 %tmp.35;
+        symbol [ width %width.5 24 12 17 ];
+[ "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" 25 8 ]
+        [ "_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_14_40_51_4_start" "_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_14_40_51_4_stop" ]
+        %height.6 = local;
+        symbol [ height %height.6 25 12 18 ];
+        %tmp.36 = lgetv %dc;
+        symbol [ dc %tmp.36 25 21 23 ];
+        symbol [ getHeight %tmp.37 25 24 33 ];
+        %tmp.37 = getv function %tmp.36 :getHeight;
+        %tmp.38 = invoke %tmp.36 %tmp.37();
+        lputv %height.6 %tmp.38;
+        symbol [ height %height.6 25 12 18 ];
+[ "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" 28 8 ]
+        %tmp.39 = lgetv %dc;
+        symbol [ dc %tmp.39 28 8 10 ];
+        symbol [ setColor %tmp.40 28 11 19 ];
+        %tmp.40 = getv function %tmp.39 :setColor;
+        symbol [ Graphics %tmp.41 28 20 28 ];
+        %tmp.41 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.42 28 29 40 ];
+        %tmp.42 = getv %tmp.41 :COLOR_WHITE;
+        symbol [ Graphics %tmp.43 28 42 50 ];
+        %tmp.43 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.44 28 51 68 ];
+        %tmp.44 = getv %tmp.43 :COLOR_TRANSPARENT;
+        invoke %tmp.39 %tmp.40(%tmp.42, %tmp.44);
+[ "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" 29 8 ]
+        %tmp.45 = lgetv %dc;
+        symbol [ dc %tmp.45 29 8 10 ];
+        symbol [ drawText %tmp.46 29 11 19 ];
+        %tmp.46 = getv function %tmp.45 :drawText;
+        %tmp.47 = lgetv %width.5;
+        symbol [ width %tmp.47 29 20 25 ];
+        %tmp.48 = 2;
+        %tmp.49 = div %tmp.47 %tmp.48;
+        %tmp.50 = lgetv %height.6;
+        symbol [ height %tmp.50 29 31 37 ];
+        %tmp.51 = 2;
+        %tmp.52 = div %tmp.50 %tmp.51;
+        %tmp.53 = 30;
+        %tmp.54 = sub %tmp.52 %tmp.53;
+        symbol [ Graphics %tmp.55 29 48 56 ];
+        %tmp.55 = getm $.Toybox.Graphics;
+        symbol [ FONT_LARGE %tmp.56 29 57 67 ];
+        %tmp.56 = getv %tmp.55 :FONT_LARGE;
+        %tmp.57 = lgetv %glucose.2;
+        symbol [ glucose %tmp.57 29 69 76 ];
+        symbol [ Graphics %tmp.58 30 20 28 ];
+        %tmp.58 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.59 30 29 48 ];
+        %tmp.59 = getv %tmp.58 :TEXT_JUSTIFY_CENTER;
+        symbol [ Graphics %tmp.60 30 51 59 ];
+        %tmp.60 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_VCENTER %tmp.61 30 60 80 ];
+        %tmp.61 = getv %tmp.60 :TEXT_JUSTIFY_VCENTER;
+        %tmp.62 = bitor %tmp.59 %tmp.61;
+        invoke %tmp.45 %tmp.46(%tmp.49, %tmp.54, %tmp.56, %tmp.57, %tmp.62);
+[ "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" 33 8 ]
+        %tmp.63 = lgetv %dc;
+        symbol [ dc %tmp.63 33 8 10 ];
+        symbol [ setColor %tmp.64 33 11 19 ];
+        %tmp.64 = getv function %tmp.63 :setColor;
+        symbol [ Graphics %tmp.65 33 20 28 ];
+        %tmp.65 = getm $.Toybox.Graphics;
+        symbol [ COLOR_LT_GRAY %tmp.66 33 29 42 ];
+        %tmp.66 = getv %tmp.65 :COLOR_LT_GRAY;
+        symbol [ Graphics %tmp.67 33 44 52 ];
+        %tmp.67 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.68 33 53 70 ];
+        %tmp.68 = getv %tmp.67 :COLOR_TRANSPARENT;
+        invoke %tmp.63 %tmp.64(%tmp.66, %tmp.68);
+[ "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" 34 8 ]
+        %tmp.69 = lgetv %dc;
+        symbol [ dc %tmp.69 34 8 10 ];
+        symbol [ drawText %tmp.70 34 11 19 ];
+        %tmp.70 = getv function %tmp.69 :drawText;
+        %tmp.71 = lgetv %width.5;
+        symbol [ width %tmp.71 34 20 25 ];
+        %tmp.72 = 2;
+        %tmp.73 = div %tmp.71 %tmp.72;
+        %tmp.74 = lgetv %height.6;
+        symbol [ height %tmp.74 34 31 37 ];
+        %tmp.75 = 2;
+        %tmp.76 = div %tmp.74 %tmp.75;
+        %tmp.77 = 25;
+        %tmp.78 = add %tmp.76 %tmp.77;
+        symbol [ Graphics %tmp.79 34 48 56 ];
+        %tmp.79 = getm $.Toybox.Graphics;
+        symbol [ FONT_MEDIUM %tmp.80 34 57 68 ];
+        %tmp.80 = getv %tmp.79 :FONT_MEDIUM;
+        %tmp.81 = "mmol/L";
+        symbol [ Graphics %tmp.82 35 20 28 ];
+        %tmp.82 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.83 35 29 48 ];
+        %tmp.83 = getv %tmp.82 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.69 %tmp.70(%tmp.73, %tmp.78, %tmp.80, %tmp.81, %tmp.83);
+[ "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" 38 8 ]
+_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_38_8_50_8_if_stmt:
+        %tmp.84 = lgetv %lastUpdateTs.4;
+        symbol [ lastUpdateTs %tmp.84 38 12 24 ];
+        %tmp.85 = null;
+        %tmp.86 = ne %tmp.84 %tmp.85;
+        bf %tmp.86 @_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_38_8_50_8_if_else_false;
+_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_38_8_50_8_if_true:
+_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_38_34_46_8_start:
+[ "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" 39 12 ]
+        [ "_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_38_34_46_8_start" "_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_38_34_46_8_stop" ]
+        %moment.7 = local;
+        symbol [ moment %moment.7 39 16 22 ];
+        symbol [ Time %tmp.89 39 29 33 ];
+        %tmp.89 = getm $.Toybox.Time;
+        symbol [ Moment %tmp.90 39 34 40 ];
+        %tmp.90 = getv function ? %tmp.89 :Moment;
+        %tmp.91 = lgetv %lastUpdateTs.4;
+        symbol [ lastUpdateTs %tmp.91 39 41 53 ];
+        %tmp.92 = as %tmp.91 { (!Null) };
+        %tmp.87 = newc %tmp.90 (%tmp.92);
+        lputv %moment.7 %tmp.87;
+        symbol [ moment %moment.7 39 16 22 ];
+[ "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" 40 12 ]
+        [ "_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_38_34_46_8_start" "_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_38_34_46_8_stop" ]
+        %info.8 = local;
+        symbol [ info %info.8 40 16 20 ];
+        symbol [ Gregorian %tmp.93 40 23 32 ];
+        %tmp.93 = getm $.Toybox.Time.Gregorian;
+        symbol [ info %tmp.94 40 33 37 ];
+        %tmp.94 = getv function %tmp.93 :info;
+        %tmp.95 = lgetv %moment.7;
+        symbol [ moment %tmp.95 40 38 44 ];
+        symbol [ Time %tmp.96 40 46 50 ];
+        %tmp.96 = getm $.Toybox.Time;
+        symbol [ FORMAT_SHORT %tmp.97 40 51 63 ];
+        %tmp.97 = getv %tmp.96 :FORMAT_SHORT;
+        %tmp.98 = invoke %tmp.93 %tmp.94(%tmp.95, %tmp.97);
+        lputv %info.8 %tmp.98;
+        symbol [ info %info.8 40 16 20 ];
+[ "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" 41 12 ]
+        [ "_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_38_34_46_8_start" "_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_38_34_46_8_stop" ]
+        %timeStr.9 = local;
+        symbol [ timeStr %timeStr.9 41 16 23 ];
+        %tmp.99 = lgetv %info.8;
+        symbol [ info %tmp.99 41 26 30 ];
+        symbol [ hour %tmp.100 41 31 35 ];
+        %tmp.100 = getv %tmp.99 :hour;
+        symbol [ format %tmp.101 41 36 42 ];
+        %tmp.101 = getv function %tmp.100 :format;
+        %tmp.102 = "%02d";
+        %tmp.103 = invoke %tmp.100 %tmp.101(%tmp.102);
+        %tmp.104 = ":";
+        %tmp.105 = add %tmp.103 %tmp.104;
+        %tmp.106 = lgetv %info.8;
+        symbol [ info %tmp.106 41 59 63 ];
+        symbol [ min %tmp.107 41 64 67 ];
+        %tmp.107 = getv %tmp.106 :min;
+        symbol [ format %tmp.108 41 68 74 ];
+        %tmp.108 = getv function %tmp.107 :format;
+        %tmp.109 = "%02d";
+        %tmp.110 = invoke %tmp.107 %tmp.108(%tmp.109);
+        %tmp.111 = add %tmp.105 %tmp.110;
+        lputv %timeStr.9 %tmp.111;
+        symbol [ timeStr %timeStr.9 41 16 23 ];
+[ "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" 43 12 ]
+        %tmp.112 = lgetv %dc;
+        symbol [ dc %tmp.112 43 12 14 ];
+        symbol [ setColor %tmp.113 43 15 23 ];
+        %tmp.113 = getv function %tmp.112 :setColor;
+        symbol [ Graphics %tmp.114 43 24 32 ];
+        %tmp.114 = getm $.Toybox.Graphics;
+        symbol [ COLOR_DK_GRAY %tmp.115 43 33 46 ];
+        %tmp.115 = getv %tmp.114 :COLOR_DK_GRAY;
+        symbol [ Graphics %tmp.116 43 48 56 ];
+        %tmp.116 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.117 43 57 74 ];
+        %tmp.117 = getv %tmp.116 :COLOR_TRANSPARENT;
+        invoke %tmp.112 %tmp.113(%tmp.115, %tmp.117);
+[ "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" 44 12 ]
+        %tmp.118 = lgetv %dc;
+        symbol [ dc %tmp.118 44 12 14 ];
+        symbol [ drawText %tmp.119 44 15 23 ];
+        %tmp.119 = getv function %tmp.118 :drawText;
+        %tmp.120 = lgetv %width.5;
+        symbol [ width %tmp.120 44 24 29 ];
+        %tmp.121 = 2;
+        %tmp.122 = div %tmp.120 %tmp.121;
+        %tmp.123 = lgetv %height.6;
+        symbol [ height %tmp.123 44 35 41 ];
+        %tmp.124 = 25;
+        %tmp.125 = sub %tmp.123 %tmp.124;
+        symbol [ Graphics %tmp.126 44 48 56 ];
+        %tmp.126 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.127 44 57 67 ];
+        %tmp.127 = getv %tmp.126 :FONT_XTINY;
+        %tmp.128 = "update in ";
+        %tmp.129 = lgetv %timeStr.9;
+        symbol [ timeStr %tmp.129 45 39 46 ];
+        %tmp.130 = add %tmp.128 %tmp.129;
+        symbol [ Graphics %tmp.131 45 48 56 ];
+        %tmp.131 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.132 45 57 76 ];
+        %tmp.132 = getv %tmp.131 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.118 %tmp.119(%tmp.122, %tmp.125, %tmp.127, %tmp.130, %tmp.132);
+_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_38_34_46_8_stop:
+        goto @_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_38_8_50_8_if_end;
+_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_38_8_50_8_if_else_false:
+_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_46_15_50_8_start:
+[ "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" 47 12 ]
+        %tmp.133 = lgetv %dc;
+        symbol [ dc %tmp.133 47 12 14 ];
+        symbol [ setColor %tmp.134 47 15 23 ];
+        %tmp.134 = getv function %tmp.133 :setColor;
+        symbol [ Graphics %tmp.135 47 24 32 ];
+        %tmp.135 = getm $.Toybox.Graphics;
+        symbol [ COLOR_DK_GRAY %tmp.136 47 33 46 ];
+        %tmp.136 = getv %tmp.135 :COLOR_DK_GRAY;
+        symbol [ Graphics %tmp.137 47 48 56 ];
+        %tmp.137 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.138 47 57 74 ];
+        %tmp.138 = getv %tmp.137 :COLOR_TRANSPARENT;
+        invoke %tmp.133 %tmp.134(%tmp.136, %tmp.138);
+[ "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" 48 12 ]
+        %tmp.139 = lgetv %dc;
+        symbol [ dc %tmp.139 48 12 14 ];
+        symbol [ drawText %tmp.140 48 15 23 ];
+        %tmp.140 = getv function %tmp.139 :drawText;
+        %tmp.141 = lgetv %width.5;
+        symbol [ width %tmp.141 48 24 29 ];
+        %tmp.142 = 2;
+        %tmp.143 = div %tmp.141 %tmp.142;
+        %tmp.144 = lgetv %height.6;
+        symbol [ height %tmp.144 48 35 41 ];
+        %tmp.145 = 25;
+        %tmp.146 = sub %tmp.144 %tmp.145;
+        symbol [ Graphics %tmp.147 48 48 56 ];
+        %tmp.147 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.148 48 57 67 ];
+        %tmp.148 = getv %tmp.147 :FONT_XTINY;
+        %tmp.149 = "await data from phone...";
+        symbol [ Graphics %tmp.150 49 52 60 ];
+        %tmp.150 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.151 49 61 80 ];
+        %tmp.151 = getv %tmp.150 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.139 %tmp.140(%tmp.143, %tmp.146, %tmp.148, %tmp.149, %tmp.151);
+_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_46_15_50_8_stop:
+_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_38_8_50_8_if_end:
+_home_techtrans_git_ottai_partner_glucoseWidget_source_glucoseWidgetView_mc_14_40_51_4_stop:
+    }
+}
+[ @file = "/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc"; @line = 1; ]
+<init> {
+}

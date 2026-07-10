@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="/home/techtrans/git/ottai-partner/glucoseWidget/manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetApp.mc" id="1" lineNum="29" parent="globals" pc="268435460" symbol="getApp"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetApp.mc" id="1" lineNum="30" parent="globals" pc="268435470" symbol="getApp"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetApp.mc" id="2" lineNum="6" parent="globals/glucoseWidgetApp" pc="268435481" symbol="&lt;init&gt;"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/bin/gen/006-B4257-00/source/Rez.mcgen" id="3" lineNum="7" parent="globals/Rez" pc="268435493" symbol="&lt;init&gt;"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="4" lineNum="8" parent="globals/glucoseWidgetView" pc="268435513" symbol="&lt;init&gt;"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetApp.mc" id="5" lineNum="13" parent="globals/glucoseWidgetApp" pc="268435525" symbol="onPhoneMessage"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetApp.mc" id="5" lineNum="14" parent="globals/glucoseWidgetApp" pc="268435528" symbol="onPhoneMessage"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetApp.mc" id="5" lineNum="15" parent="globals/glucoseWidgetApp" pc="268435536" symbol="onPhoneMessage"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetApp.mc" id="5" lineNum="16" parent="globals/glucoseWidgetApp" pc="268435557" symbol="onPhoneMessage"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetApp.mc" id="5" lineNum="17" parent="globals/glucoseWidgetApp" pc="268435575" symbol="onPhoneMessage"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetApp.mc" id="5" lineNum="18" parent="globals/glucoseWidgetApp" pc="268435601" symbol="onPhoneMessage"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetApp.mc" id="5" lineNum="19" parent="globals/glucoseWidgetApp" pc="268435635" symbol="onPhoneMessage"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetApp.mc" id="6" lineNum="24" parent="globals/glucoseWidgetApp" pc="268435653" symbol="getInitialView"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetApp.mc" id="6" lineNum="25" parent="globals/glucoseWidgetApp" pc="268435655" symbol="getInitialView"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetApp.mc" id="7" lineNum="8" parent="globals/glucoseWidgetApp" pc="268435681" symbol="initialize"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetApp.mc" id="7" lineNum="9" parent="globals/glucoseWidgetApp" pc="268435683" symbol="initialize"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetApp.mc" id="7" lineNum="10" parent="globals/glucoseWidgetApp" pc="268435695" symbol="initialize"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="8" lineNum="10" parent="globals/glucoseWidgetView" pc="268435722" symbol="initialize"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="8" lineNum="11" parent="globals/glucoseWidgetView" pc="268435724" symbol="initialize"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="14" parent="globals/glucoseWidgetView" pc="268435737" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="15" parent="globals/glucoseWidgetView" pc="268435740" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="16" parent="globals/glucoseWidgetView" pc="268435756" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="18" parent="globals/glucoseWidgetView" pc="268435764" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="19" parent="globals/glucoseWidgetView" pc="268435783" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="21" parent="globals/glucoseWidgetView" pc="268435801" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="22" parent="globals/glucoseWidgetView" pc="268435820" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="24" parent="globals/glucoseWidgetView" pc="268435834" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="25" parent="globals/glucoseWidgetView" pc="268435843" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="28" parent="globals/glucoseWidgetView" pc="268435852" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="29" parent="globals/glucoseWidgetView" pc="268435869" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="33" parent="globals/glucoseWidgetView" pc="268435898" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="34" parent="globals/glucoseWidgetView" pc="268435915" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="38" parent="globals/glucoseWidgetView" pc="268435947" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="39" parent="globals/glucoseWidgetView" pc="268435953" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="40" parent="globals/glucoseWidgetView" pc="268435979" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="41" parent="globals/glucoseWidgetView" pc="268435996" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="43" parent="globals/glucoseWidgetView" pc="268436043" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="44" parent="globals/glucoseWidgetView" pc="268436059" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="47" parent="globals/glucoseWidgetView" pc="268436093" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="48" parent="globals/glucoseWidgetView" pc="268436109" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/bin/gen/006-B4257-00/source/Rez.mcgen" id="10" lineNum="14" parent="globals/Rez/Layouts" pc="268436138" symbol="MainLayout"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/bin/gen/006-B4257-00/source/Rez.mcgen" id="10" lineNum="15" parent="globals/Rez/Layouts" pc="268436149" symbol="MainLayout"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/bin/gen/006-B4257-00/source/Rez.mcgen" id="10" lineNum="16" parent="globals/Rez/Layouts" pc="268436236" symbol="MainLayout"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/bin/gen/006-B4257-00/source/Rez.mcgen" id="10" lineNum="18" parent="globals/Rez/Layouts" pc="268436286" symbol="MainLayout"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry id="12" method="true" symbol="MainLayout"/>
+        <entry id="8390424" module="true" symbol="Storage"/>
+        <entry id="8388924" module="true" symbol="Gregorian"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry field="true" id="13" symbol="AppName"/>
+        <entry id="5" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="8389345" symbol="rezId"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="2" module="true" symbol="globals/Rez"/>
+        <entry field="true" id="11" symbol="id_monkey"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry field="true" id="8389065" symbol="locY"/>
+        <entry field="true" id="8389064" symbol="locX"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="8389275" method="true" symbol="getApp"/>
+        <entry id="4" module="true" symbol="globals/Rez/Layouts"/>
+        <entry field="true" id="8389063" symbol="identifier"/>
+        <entry id="8388637" module="true" symbol="Communications"/>
+        <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="8388645" module="true" symbol="Time"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry id="8" method="true" symbol="onPhoneMessage"/>
+        <entry id="7" object="true" symbol="glucoseWidgetView"/>
+        <entry field="true" id="10" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="9" module="true" symbol="Layouts"/>
+        <entry id="6" object="true" symbol="glucoseWidgetApp"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+    </symbolTable>
+    <localVars>
+        <entry arg="true" endPc="268435652" name="msg" stackId="1" startPc="268435525"/>
+        <entry endPc="268435651" name="data" stackId="2" startPc="268435528"/>
+        <entry arg="true" endPc="268436137" name="dc" stackId="1" startPc="268435737"/>
+        <entry endPc="268436136" name="glucoseValue" stackId="2" startPc="268435740"/>
+        <entry endPc="268436136" name="glucose" stackId="3" startPc="268435740"/>
+        <entry endPc="268436136" name="lastUpdateValue" stackId="4" startPc="268435740"/>
+        <entry endPc="268436136" name="lastUpdateTs" stackId="5" startPc="268435740"/>
+        <entry endPc="268436136" name="width" stackId="6" startPc="268435740"/>
+        <entry endPc="268436136" name="height" stackId="7" startPc="268435740"/>
+        <entry endPc="268436089" name="moment" stackId="8" startPc="268435953"/>
+        <entry endPc="268436089" name="info" stackId="9" startPc="268435953"/>
+        <entry endPc="268436089" name="timeStr" stackId="10" startPc="268435953"/>
+        <entry arg="true" endPc="268436295" name="dc" stackId="1" startPc="268436138"/>
+        <entry endPc="268436295" name="rez_cmp_local_bitmap_id_monkey" stackId="2" startPc="268436149"/>
+    </localVars>
+    <deviceInfo deviceVersion="3cbcff5b61d759a7585c5fa7606e74c0bd5dfa74" partNumber="006-B4257-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="id_monkey"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="58" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/glucoseWidgetApp" offset="125" parentId="globals" symbolId="glucoseWidgetApp" type="class"/>
+        <dataEntry label="globals/Rez" offset="187" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/glucoseWidgetView" offset="240" parentId="globals" symbolId="glucoseWidgetView" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="293" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Layouts" offset="337" parentId="Rez" symbolId="Layouts" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="372" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435480" name="getApp" startPc="268435460">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435492" name="&lt;init&gt;" parent="glucoseWidgetApp" startPc="268435481">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435512" name="&lt;init&gt;" parent="Rez" startPc="268435493">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435524" name="&lt;init&gt;" parent="glucoseWidgetView" startPc="268435513">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435652" name="onPhoneMessage" parent="glucoseWidgetApp" startPc="268435525">
+            <param id="msg"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435680" name="getInitialView" parent="glucoseWidgetApp" startPc="268435653">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435721" name="initialize" parent="glucoseWidgetApp" startPc="268435681">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Layouts">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435736" name="initialize" parent="glucoseWidgetView" startPc="268435722">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436137" name="onUpdate" parent="glucoseWidgetView" startPc="268435737">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436295" name="MainLayout" parent="Layouts" startPc="268436138">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>
