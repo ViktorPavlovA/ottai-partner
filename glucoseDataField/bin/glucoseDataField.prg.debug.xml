@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="/home/techtrans/git/ottai-partner/glucoseDataField/manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" id="1" lineNum="37" parent="globals" pc="268435460" symbol="getApp"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" id="1" lineNum="38" parent="globals" pc="268435470" symbol="getApp"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/bin/gen/006-B4257-00/source/Rez.mcgen" id="2" lineNum="7" parent="globals/Rez" pc="268435481" symbol="&lt;init&gt;"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldView.mc" id="3" lineNum="6" parent="globals/glucoseDataFieldView" pc="268435501" symbol="&lt;init&gt;"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" id="4" lineNum="6" parent="globals/glucoseDataFieldApp" pc="268435513" symbol="&lt;init&gt;"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldView.mc" id="5" lineNum="14" parent="globals/glucoseDataFieldView" pc="268435525" symbol="compute"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldView.mc" id="5" lineNum="15" parent="globals/glucoseDataFieldView" pc="268435528" symbol="compute"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldView.mc" id="5" lineNum="17" parent="globals/glucoseDataFieldView" pc="268435547" symbol="compute"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldView.mc" id="5" lineNum="18" parent="globals/glucoseDataFieldView" pc="268435553" symbol="compute"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldView.mc" id="5" lineNum="21" parent="globals/glucoseDataFieldView" pc="268435562" symbol="compute"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldView.mc" id="6" lineNum="8" parent="globals/glucoseDataFieldView" pc="268435570" symbol="initialize"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldView.mc" id="6" lineNum="9" parent="globals/glucoseDataFieldView" pc="268435572" symbol="initialize"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldView.mc" id="6" lineNum="10" parent="globals/glucoseDataFieldView" pc="268435584" symbol="initialize"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" id="7" lineNum="12" parent="globals/glucoseDataFieldApp" pc="268435597" symbol="onStart"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" id="7" lineNum="14" parent="globals/glucoseDataFieldApp" pc="268435599" symbol="onStart"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" id="8" lineNum="25" parent="globals/glucoseDataFieldApp" pc="268435626" symbol="onPhoneMessage"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" id="8" lineNum="26" parent="globals/glucoseDataFieldApp" pc="268435629" symbol="onPhoneMessage"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" id="8" lineNum="27" parent="globals/glucoseDataFieldApp" pc="268435637" symbol="onPhoneMessage"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" id="8" lineNum="28" parent="globals/glucoseDataFieldApp" pc="268435658" symbol="onPhoneMessage"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" id="8" lineNum="29" parent="globals/glucoseDataFieldApp" pc="268435675" symbol="onPhoneMessage"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" id="8" lineNum="30" parent="globals/glucoseDataFieldApp" pc="268435681" symbol="onPhoneMessage"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" id="8" lineNum="31" parent="globals/glucoseDataFieldApp" pc="268435707" symbol="onPhoneMessage"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" id="9" lineNum="20" parent="globals/glucoseDataFieldApp" pc="268435748" symbol="getInitialView"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" id="9" lineNum="21" parent="globals/glucoseDataFieldApp" pc="268435750" symbol="getInitialView"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" id="10" lineNum="8" parent="globals/glucoseDataFieldApp" pc="268435776" symbol="initialize"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" id="10" lineNum="9" parent="globals/glucoseDataFieldApp" pc="268435778" symbol="initialize"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" id="11" lineNum="17" parent="globals/glucoseDataFieldApp" pc="268435791" symbol="onStop"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry id="8390424" module="true" symbol="Storage"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry field="true" id="9" symbol="AppName"/>
+        <entry id="4" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="8388631" module="true" symbol="Activity"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="2" module="true" symbol="globals/Rez"/>
+        <entry id="5" object="true" symbol="glucoseDataFieldApp"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="8389275" method="true" symbol="getApp"/>
+        <entry id="8389137" method="true" symbol="compute"/>
+        <entry id="6" object="true" symbol="glucoseDataFieldView"/>
+        <entry id="8388637" module="true" symbol="Communications"/>
+        <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry id="7" method="true" symbol="onPhoneMessage"/>
+        <entry field="true" id="8" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="8389279" method="true" symbol="onStart"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+    </symbolTable>
+    <localVars>
+        <entry arg="true" endPc="268435569" name="info" stackId="1" startPc="268435525"/>
+        <entry endPc="268435569" name="glucose" stackId="2" startPc="268435528"/>
+        <entry arg="true" endPc="268435625" name="state" stackId="1" startPc="268435597"/>
+        <entry arg="true" endPc="268435747" name="msg" stackId="1" startPc="268435626"/>
+        <entry endPc="268435746" name="data" stackId="2" startPc="268435629"/>
+        <entry endPc="268435743" name="glucose" stackId="3" startPc="268435658"/>
+    </localVars>
+    <deviceInfo deviceVersion="3cbcff5b61d759a7585c5fa7606e74c0bd5dfa74" partNumber="006-B4257-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="49" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/Rez" offset="116" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/glucoseDataFieldView" offset="160" parentId="globals" symbolId="glucoseDataFieldView" type="class"/>
+        <dataEntry label="globals/glucoseDataFieldApp" offset="213" parentId="globals" symbolId="glucoseDataFieldApp" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="293" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="328" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435480" name="getApp" startPc="268435460">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435500" name="&lt;init&gt;" parent="Rez" startPc="268435481">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435512" name="&lt;init&gt;" parent="glucoseDataFieldView" startPc="268435501">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435524" name="&lt;init&gt;" parent="glucoseDataFieldApp" startPc="268435513">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435569" name="compute" parent="glucoseDataFieldView" startPc="268435525">
+            <param id="info"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435596" name="initialize" parent="glucoseDataFieldView" startPc="268435570">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435625" name="onStart" parent="glucoseDataFieldApp" startPc="268435597">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435747" name="onPhoneMessage" parent="glucoseDataFieldApp" startPc="268435626">
+            <param id="msg"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435775" name="getInitialView" parent="glucoseDataFieldApp" startPc="268435748">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435790" name="initialize" parent="glucoseDataFieldApp" startPc="268435776">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435793" name="onStop" parent="glucoseDataFieldApp" startPc="268435791">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>

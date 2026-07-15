@@ -8,7 +8,7 @@ object GarminConnectManager {
 
     private const val TAG = "GarminConnect"
 
-    private const val APP_ID = "53af62d0-6b1e-4cf8-939c-e11e31b750c3"
+    private const val APP_ID = "2898e68b-3cf6-43e7-aec1-22201a6db925"
 
     private var connectIQ: ConnectIQ? = null
     private var currentDevice: IQDevice? = null
