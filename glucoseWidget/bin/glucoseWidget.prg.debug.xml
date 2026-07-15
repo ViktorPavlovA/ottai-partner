@@ -40,33 +40,26 @@
         <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="41" parent="globals/glucoseWidgetView" pc="268435996" symbol="onUpdate"/>
         <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="43" parent="globals/glucoseWidgetView" pc="268436043" symbol="onUpdate"/>
         <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="44" parent="globals/glucoseWidgetView" pc="268436059" symbol="onUpdate"/>
-        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="47" parent="globals/glucoseWidgetView" pc="268436093" symbol="onUpdate"/>
-        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="48" parent="globals/glucoseWidgetView" pc="268436109" symbol="onUpdate"/>
-        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/bin/gen/006-B4257-00/source/Rez.mcgen" id="10" lineNum="14" parent="globals/Rez/Layouts" pc="268436138" symbol="MainLayout"/>
-        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/bin/gen/006-B4257-00/source/Rez.mcgen" id="10" lineNum="15" parent="globals/Rez/Layouts" pc="268436149" symbol="MainLayout"/>
-        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/bin/gen/006-B4257-00/source/Rez.mcgen" id="10" lineNum="16" parent="globals/Rez/Layouts" pc="268436236" symbol="MainLayout"/>
-        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/bin/gen/006-B4257-00/source/Rez.mcgen" id="10" lineNum="18" parent="globals/Rez/Layouts" pc="268436286" symbol="MainLayout"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="47" parent="globals/glucoseWidgetView" pc="268436099" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/source/glucoseWidgetView.mc" id="9" lineNum="48" parent="globals/glucoseWidgetView" pc="268436115" symbol="onUpdate"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/bin/gen/006-B4257-00/source/Rez.mcgen" id="10" lineNum="13" parent="globals/Rez/Layouts" pc="268436150" symbol="MainLayout"/>
+        <entry filename="/home/techtrans/git/ottai-partner/glucoseWidget/bin/gen/006-B4257-00/source/Rez.mcgen" id="10" lineNum="14" parent="globals/Rez/Layouts" pc="268436160" symbol="MainLayout"/>
     </pcToLineNum>
     <symbolTable>
         <entry id="8388639" module="true" symbol="Graphics"/>
         <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
-        <entry id="12" method="true" symbol="MainLayout"/>
+        <entry id="11" method="true" symbol="MainLayout"/>
         <entry id="8390424" module="true" symbol="Storage"/>
         <entry id="8388924" module="true" symbol="Gregorian"/>
         <entry field="true" id="8388611" module="true" symbol="Toybox"/>
-        <entry field="true" id="13" symbol="AppName"/>
+        <entry field="true" id="12" symbol="AppName"/>
         <entry id="5" module="true" symbol="globals/Rez/Strings"/>
-        <entry id="8389345" symbol="rezId"/>
         <entry id="8388648" module="true" symbol="WatchUi"/>
         <entry id="2" module="true" symbol="globals/Rez"/>
-        <entry field="true" id="11" symbol="id_monkey"/>
         <entry id="8389124" method="true" symbol="onUpdate"/>
-        <entry field="true" id="8389065" symbol="locY"/>
-        <entry field="true" id="8389064" symbol="locX"/>
         <entry id="8388771" module="true" object="true" symbol="Drawables"/>
         <entry id="8389275" method="true" symbol="getApp"/>
         <entry id="4" module="true" symbol="globals/Rez/Layouts"/>
-        <entry field="true" id="8389063" symbol="identifier"/>
         <entry id="8388637" module="true" symbol="Communications"/>
         <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
         <entry id="8388645" module="true" symbol="Time"/>
@@ -87,24 +80,22 @@
     <localVars>
         <entry arg="true" endPc="268435652" name="msg" stackId="1" startPc="268435525"/>
         <entry endPc="268435651" name="data" stackId="2" startPc="268435528"/>
-        <entry arg="true" endPc="268436137" name="dc" stackId="1" startPc="268435737"/>
-        <entry endPc="268436136" name="glucoseValue" stackId="2" startPc="268435740"/>
-        <entry endPc="268436136" name="glucose" stackId="3" startPc="268435740"/>
-        <entry endPc="268436136" name="lastUpdateValue" stackId="4" startPc="268435740"/>
-        <entry endPc="268436136" name="lastUpdateTs" stackId="5" startPc="268435740"/>
-        <entry endPc="268436136" name="width" stackId="6" startPc="268435740"/>
-        <entry endPc="268436136" name="height" stackId="7" startPc="268435740"/>
-        <entry endPc="268436089" name="moment" stackId="8" startPc="268435953"/>
-        <entry endPc="268436089" name="info" stackId="9" startPc="268435953"/>
-        <entry endPc="268436089" name="timeStr" stackId="10" startPc="268435953"/>
-        <entry arg="true" endPc="268436295" name="dc" stackId="1" startPc="268436138"/>
-        <entry endPc="268436295" name="rez_cmp_local_bitmap_id_monkey" stackId="2" startPc="268436149"/>
+        <entry arg="true" endPc="268436149" name="dc" stackId="1" startPc="268435737"/>
+        <entry endPc="268436148" name="glucoseValue" stackId="2" startPc="268435740"/>
+        <entry endPc="268436148" name="glucose" stackId="3" startPc="268435740"/>
+        <entry endPc="268436148" name="lastUpdateValue" stackId="4" startPc="268435740"/>
+        <entry endPc="268436148" name="lastUpdateTs" stackId="5" startPc="268435740"/>
+        <entry endPc="268436148" name="width" stackId="6" startPc="268435740"/>
+        <entry endPc="268436148" name="height" stackId="7" startPc="268435740"/>
+        <entry endPc="268436095" name="moment" stackId="8" startPc="268435953"/>
+        <entry endPc="268436095" name="info" stackId="9" startPc="268435953"/>
+        <entry endPc="268436095" name="timeStr" stackId="10" startPc="268435953"/>
+        <entry arg="true" endPc="268436162" name="dc" stackId="1" startPc="268436150"/>
     </localVars>
     <deviceInfo deviceVersion="3cbcff5b61d759a7585c5fa7606e74c0bd5dfa74" partNumber="006-B4257-00"/>
     <annotations>
         <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
         <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
-        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="id_monkey"/>
     </annotations>
     <dataEntryOffsetMappings>
         <dataEntry label="globals" offset="58" parentId="" symbolId="globals" type="module"/>
@@ -112,8 +103,8 @@
         <dataEntry label="globals/Rez" offset="187" parentId="globals" symbolId="Rez" type="module"/>
         <dataEntry label="globals/glucoseWidgetView" offset="240" parentId="globals" symbolId="glucoseWidgetView" type="class"/>
         <dataEntry label="globals/Rez/Drawables" offset="293" parentId="Rez" symbolId="Drawables" type="module"/>
-        <dataEntry label="globals/Rez/Layouts" offset="337" parentId="Rez" symbolId="Layouts" type="module"/>
-        <dataEntry label="globals/Rez/Strings" offset="372" parentId="Rez" symbolId="Strings" type="module"/>
+        <dataEntry label="globals/Rez/Layouts" offset="328" parentId="Rez" symbolId="Layouts" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="363" parentId="Rez" symbolId="Strings" type="module"/>
     </dataEntryOffsetMappings>
     <functions>
         <functionEntry accessMode="public" endPc="268435480" name="getApp" startPc="268435460">
@@ -150,11 +141,11 @@
         <functionEntry accessMode="public" endPc="268435736" name="initialize" parent="glucoseWidgetView" startPc="268435722">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436137" name="onUpdate" parent="glucoseWidgetView" startPc="268435737">
+        <functionEntry accessMode="public" endPc="268436149" name="onUpdate" parent="glucoseWidgetView" startPc="268435737">
             <param id="dc"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436295" name="MainLayout" parent="Layouts" startPc="268436138">
+        <functionEntry accessMode="public" endPc="268436162" name="MainLayout" parent="Layouts" startPc="268436150">
             <param id="dc"/>
             <documentation/>
         </functionEntry>

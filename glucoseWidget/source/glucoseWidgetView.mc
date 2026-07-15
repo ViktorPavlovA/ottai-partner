@@ -41,11 +41,11 @@ class glucoseWidgetView extends WatchUi.View {
             var timeStr = info.hour.format("%02d") + ":" + info.min.format("%02d");
 
             dc.setColor(Graphics.COLOR_DK_GRAY, Graphics.COLOR_TRANSPARENT);
-            dc.drawText(width / 2, height - 25, Graphics.FONT_XTINY, 
+            dc.drawText(width / 2, height - height / 3.5, Graphics.FONT_XTINY, 
                         "update in " + timeStr, Graphics.TEXT_JUSTIFY_CENTER);
         } else {
             dc.setColor(Graphics.COLOR_DK_GRAY, Graphics.COLOR_TRANSPARENT);
-            dc.drawText(width / 2, height - 25, Graphics.FONT_XTINY, 
+            dc.drawText(width / 2, height - height / 3.5, Graphics.FONT_XTINY, 
                         "await data from phone...", Graphics.TEXT_JUSTIFY_CENTER);
         }
     }

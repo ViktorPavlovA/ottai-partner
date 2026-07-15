@@ -19,3 +19,6 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+# Garmin Connect IQ SDK
+-keep class com.garmin.android.connectiq.** { *; }
+-keep class com.garmin.android.connectiq.**$* { *; }

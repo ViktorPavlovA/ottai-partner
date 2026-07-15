@@ -52,4 +52,6 @@ dependencies {
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
     debugImplementation(libs.androidx.compose.ui.tooling)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
+    implementation("com.garmin.connectiq:ciq-companion-app-sdk:2.2.0@aar")
+    //implementation(libs.garmin.ciq)
 }
