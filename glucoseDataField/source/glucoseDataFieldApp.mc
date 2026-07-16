@@ -2,6 +2,8 @@ import Toybox.Application;
 import Toybox.Lang;
 import Toybox.WatchUi;
 import Toybox.Communications;
+import Toybox.Application.Storage;
+import Toybox.Time;
 
 class glucoseDataFieldApp extends Application.AppBase {
 
@@ -10,7 +12,6 @@ class glucoseDataFieldApp extends Application.AppBase {
     }
 
     function onStart(state as Dictionary?) as Void {
-        // Регистрируем приём сообщений с телефона
         Communications.registerForPhoneAppMessages(method(:onPhoneMessage));
     }
 
@@ -24,11 +25,20 @@ class glucoseDataFieldApp extends Application.AppBase {
     // Обработка сообщений с телефона
     function onPhoneMessage(msg as Communications.PhoneAppMessage) as Void {
         var data = msg.data;
+
         if (data != null && data instanceof Dictionary) {
-            var glucose = data.get("glucose");
-            if (glucose != null) {
-                Application.Storage.setValue("glucose", glucose.toString());
-                Application.Storage.setValue("lastUpdate", Time.now().value());
+            var glucoseValue = data.get("glucose");
+
+            if (glucoseValue != null) {
+                // Сохраняем предыдущее значение для расчёта тренда
+                var prev = Storage.getValue("glucose");
+                if (prev != null) {
+                    Storage.setValue("prevGlucose", prev);
+                }
+
+                // Сохраняем новое значение и время
+                Storage.setValue("glucose", glucoseValue.toString());
+                Storage.setValue("lastUpdate", Time.now().value());
             }
         }
     }

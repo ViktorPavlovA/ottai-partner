@@ -1,23 +1,89 @@
 import Toybox.Activity;
+import Toybox.Graphics;
 import Toybox.Lang;
 import Toybox.WatchUi;
 import Toybox.Application.Storage;
+import Toybox.Time;
 
-class glucoseDataFieldView extends WatchUi.SimpleDataField {
+class glucoseDataFieldView extends WatchUi.DataField {
 
     function initialize() {
-        SimpleDataField.initialize();
-        label = "Глюкоза";
+        DataField.initialize();
     }
 
+    function compute(info as Activity.Info) as Null {
+        return null;
+    }
 
-    function compute(info as Activity.Info) {
-        var glucose = Storage.getValue("glucose");
+    function onUpdate(dc as Graphics.Dc) as Void {
+        dc.setColor(Graphics.COLOR_BLACK, Graphics.COLOR_BLACK);
+        dc.clear();
 
-        if (glucose == null) {
-            return "--";
+        // === Получаем данные безопасно ===
+        var glucoseValue = Storage.getValue("glucose");
+        var glucose = (glucoseValue != null) ? glucoseValue.toString() : "--";
+
+        var lastUpdateValue = Storage.getValue("lastUpdate");
+        var lastUpdate = (lastUpdateValue != null) ? lastUpdateValue as Number : null;
+
+        var prevGlucoseValue = Storage.getValue("prevGlucose");
+        var prevGlucose = (prevGlucoseValue != null) ? prevGlucoseValue.toString() : null;
+
+        var width = dc.getWidth();
+        var height = dc.getHeight();
+
+        // === Большое значение глюкозы ===
+        dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
+        dc.drawText(width / 2, height / 2 - 40, Graphics.FONT_NUMBER_HOT, glucose,
+                    Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
+
+        // === Стрелка тренда ===
+        if (prevGlucose != null && glucose != "--") {
+            var current = glucose.toFloat();
+            var previous = prevGlucose.toFloat();
+            var delta = current - previous;
+
+            var arrow = getTrendArrow(delta);
+            var arrowColor = getTrendColor(delta);
+
+            dc.setColor(arrowColor, Graphics.COLOR_TRANSPARENT);
+            dc.drawText(width / 2, height / 2 + 35, Graphics.FONT_LARGE, arrow,
+                        Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
         }
 
-        return glucose.toString();
+        // === Время последнего обновления ===
+        if (lastUpdate != null) {
+            var minutesAgo = (Time.now().value() - lastUpdate) / 60;
+            var timeText = minutesAgo.toNumber() + " min ago";
+
+            dc.setColor(Graphics.COLOR_LT_GRAY, Graphics.COLOR_TRANSPARENT);
+            dc.drawText(width / 2, height - 35, Graphics.FONT_XTINY, timeText,
+                        Graphics.TEXT_JUSTIFY_CENTER);
+        }
+    }
+
+    // Определяем стрелку тренда
+    function getTrendArrow(delta as Float) as String {
+        if (delta >= 0 && delta < 0.3)        { return "→"; }
+        if (delta >= 0.3 && delta <= 0.5)     { return "↗"; }
+        if (delta > 0.5 && delta <= 0.8)      { return "↑"; }
+        if (delta > 0.8)                      { return "↑↑"; }
+
+        if (delta <= -0.3 && delta >= -0.5)   { return "↘"; }
+        if (delta < -0.5 && delta >= -0.8)    { return "↓"; }
+        if (delta < -0.8)                     { return "↓↓"; }
+
+        return "→";
+    }
+
+    // Определяем цвет стрелки
+    function getTrendColor(delta as Float) as Number {
+        if (delta > 0) {
+            return Graphics.COLOR_RED;
+        } else if (delta < 0) {
+            return Graphics.COLOR_BLUE;
+        } else {
+            return Graphics.COLOR_GREEN;
+        }
     }
 }
