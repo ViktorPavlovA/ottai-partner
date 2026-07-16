@@ -4,6 +4,7 @@ import Toybox.Lang;
 import Toybox.WatchUi;
 import Toybox.Application.Storage;
 import Toybox.Time;
+import Toybox.Attention;
 
 class glucoseDataFieldView extends WatchUi.DataField {
 
@@ -34,10 +35,14 @@ class glucoseDataFieldView extends WatchUi.DataField {
 
         // === Большое значение глюкозы ===
         dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
-        dc.drawText(width / 2, height / 2 - 40, Graphics.FONT_NUMBER_HOT, glucose,
+        dc.drawText(width / 2, height / 3, Graphics.FONT_NUMBER_HOT, glucose,
                     Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
 
-        // === Стрелка тренда ===
+        dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
+        dc.drawText(width / 2, height / 15, Graphics.FONT_SMALL, "Glucose",
+                    Graphics.TEXT_JUSTIFY_CENTER);
+
+        // === Стрелка тренда + Вибрация ===
         if (prevGlucose != null && glucose != "--") {
             var current = glucose.toFloat();
             var previous = prevGlucose.toFloat();
@@ -46,8 +51,11 @@ class glucoseDataFieldView extends WatchUi.DataField {
             var arrow = getTrendArrow(delta);
             var arrowColor = getTrendColor(delta);
 
+            // === ВИБРАЦИЯ ===
+            checkAndVibrate(current, delta);
+
             dc.setColor(arrowColor, Graphics.COLOR_TRANSPARENT);
-            dc.drawText(width / 2, height / 2 + 35, Graphics.FONT_LARGE, arrow,
+            dc.drawText(width / 2, height / 3 + height / 5, Graphics.FONT_SYSTEM_LARGE, arrow,
                         Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
         }
 
@@ -57,12 +65,59 @@ class glucoseDataFieldView extends WatchUi.DataField {
             var timeText = minutesAgo.toNumber() + " min ago";
 
             dc.setColor(Graphics.COLOR_LT_GRAY, Graphics.COLOR_TRANSPARENT);
-            dc.drawText(width / 2, height - 35, Graphics.FONT_XTINY, timeText,
+            dc.drawText(width / 2, height - height / 3, Graphics.FONT_XTINY, timeText,
                         Graphics.TEXT_JUSTIFY_CENTER);
         }
     }
 
-    // Определяем стрелку тренда
+    // ==================== ВИБРАЦИЯ ====================
+    function checkAndVibrate(glucose as Float, delta as Float) as Void {
+        var shouldVibrate = false;
+
+        // 1. Глюкоза ≤ 7.5 и резкое понижение
+        if (glucose <= 7.5) {
+            if ((delta < -0.5 && delta >= -0.8) || (delta < -0.8)) {
+                shouldVibrate = true;
+            }
+        }
+
+        // 2. Глюкоза < 6.0 и умеренное понижение
+        if (glucose < 6.0) {
+            if (delta <= -0.3 && delta >= -0.5) {
+                shouldVibrate = true;
+            }
+        }
+
+        // 3. Глюкоза > 13 и повышение
+        if (glucose > 13) {
+            if ((delta >= 0.3 && delta <= 0.5) || 
+                (delta > 0.5 && delta <= 0.8) || 
+                (delta > 0.8)) {
+                shouldVibrate = true;
+            }
+        }
+
+        // 4. Глюкоза > 14 — вибрация при любом тренде
+        if (glucose > 14) {
+            shouldVibrate = true;
+        }
+        if (glucose < 4.3) {
+            shouldVibrate = true;
+        }
+
+        if (shouldVibrate) {
+            triggerVibration();
+        }
+    }
+
+    function triggerVibration() as Void {
+        Attention.vibrate([
+            new Attention.VibeProfile(80, 250),
+            new Attention.VibeProfile(60, 150)
+        ]);
+    }
+
+    // ==================== Стрелки тренда ====================
     function getTrendArrow(delta as Float) as String {
         if (delta >= 0 && delta < 0.3)        { return "→"; }
         if (delta >= 0.3 && delta <= 0.5)     { return "↗"; }
@@ -76,7 +131,6 @@ class glucoseDataFieldView extends WatchUi.DataField {
         return "→";
     }
 
-    // Определяем цвет стрелки
     function getTrendColor(delta as Float) as Number {
         if (delta > 0) {
             return Graphics.COLOR_RED;
