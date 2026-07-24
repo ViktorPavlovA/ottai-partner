@@ -1,11 +1,15 @@
 package com.example.test
 
 import android.app.Notification
+import android.os.Environment
 import android.service.notification.NotificationListenerService
 import android.service.notification.StatusBarNotification
 import android.util.Log
 import android.widget.RemoteViews
-import java.util.regex.Pattern
+import java.io.File
+import java.io.FileOutputStream
+import java.text.SimpleDateFormat
+import java.util.*
 
 object GlucoseRepository {
     private val _currentGlucose = kotlinx.coroutines.flow.MutableStateFlow("--")
@@ -25,6 +29,14 @@ object GlucoseRepository {
 
     private val _allExtras = kotlinx.coroutines.flow.MutableStateFlow("")
     val allExtras: kotlinx.coroutines.flow.StateFlow<String> = _allExtras
+
+    // === Управление записью логов ===
+    private val _isLogging = kotlinx.coroutines.flow.MutableStateFlow(false)
+    val isLogging: kotlinx.coroutines.flow.StateFlow<Boolean> = _isLogging
+
+    fun toggleLogging() {
+        _isLogging.value = !_isLogging.value
+    }
 
     fun update(
         packageName: String,
@@ -92,6 +104,20 @@ class OttaiNotificationListener : NotificationListenerService() {
         val glucoseValue = findGlucoseValue(combinedText)
         Log.d(TAG, "glucoseValue: $glucoseValue")
 
+        // === ЗАПИСЬ В ЛОГ (если включена) ===
+        if (GlucoseRepository.isLogging.value) {
+            writeToLogFile(
+                packageName = sbn.packageName,
+                title = title,
+                text = text,
+                bigText = bigText,
+                combinedText = combinedText,
+                remoteViewText = remoteViewText ?: "",
+                allExtras = extrasBuilder.toString(),
+                glucose = glucoseValue
+            )
+        }
+
         GlucoseRepository.update(
             packageName = sbn.packageName,
             glucose = glucoseValue,
@@ -99,6 +125,56 @@ class OttaiNotificationListener : NotificationListenerService() {
             remoteViewText = remoteViewText ?: "",
             allExtras = extrasBuilder.toString()
         )
+    }
+
+    private fun writeToLogFile(
+        packageName: String,
+        title: String,
+        text: String,
+        bigText: String,
+        combinedText: String,
+        remoteViewText: String,
+        allExtras: String,
+        glucose: String?
+    ) {
+        try {
+            // Сохраняем в публичную папку Download
+            val downloadsDir = Environment.getExternalStoragePublicDirectory(
+                Environment.DIRECTORY_DOWNLOADS
+            )
+
+            if (!downloadsDir.exists()) {
+                downloadsDir.mkdirs()
+            }
+
+            val logFile = File(downloadsDir, "ottai_log.txt")
+
+            val time = SimpleDateFormat("yyyy-MM-dd HH:mm:ss.SSS", Locale.getDefault())
+                .format(Date())
+
+            val entry = buildString {
+                appendLine("==================================================")
+                appendLine("TIME: $time")
+                appendLine("PACKAGE: $packageName")
+                appendLine("TITLE: $title")
+                appendLine("TEXT: $text")
+                appendLine("BIG_TEXT: $bigText")
+                appendLine("COMBINED: $combinedText")
+                appendLine("REMOTE_VIEWS: $remoteViewText")
+                appendLine("PARSED_GLUCOSE: $glucose")
+                appendLine("----- EXTRAS -----")
+                appendLine(allExtras)
+                appendLine()
+            }
+
+            FileOutputStream(logFile, true).use { fos ->
+                fos.write(entry.toByteArray(Charsets.UTF_8))
+            }
+
+            Log.d(TAG, "Лог записан в: ${logFile.absolutePath}")
+        } catch (e: Exception) {
+            Log.e(TAG, "Ошибка записи лога", e)
+        }
     }
 
     private fun extractTextFromRemoteViewsSafe(notification: Notification): String? {
@@ -165,22 +241,32 @@ class OttaiNotificationListener : NotificationListenerService() {
         }
     }
 
+    /**
+     * Улучшенный парсер глюкозы.
+     * Берёт только значения, стоящие перед mmol/L / ммоль/л
+     * и имеющие реалистичную величину (≥ 1.5).
+     * Это отсекает ложные срабатывания типа "0,17 ммоль/л в минуту".
+     */
     private fun findGlucoseValue(text: String): String? {
-        val withUnitRegex = Regex(
-            """(\d+[.,]?\d*)\s*(mmol/L|mmol/l|mg/dL|mg/dl|mmol|mg)""",
+        val unitRegex = Regex(
+            """(\d+[.,]\d+|\d+)\s*(mmol/L|mmol/l|ммоль/л|ммоль/L)""",
             RegexOption.IGNORE_CASE
         )
-        val matchWithUnit = withUnitRegex.find(text)
-        if (matchWithUnit != null) {
-            return matchWithUnit.groupValues[1].replace(',', '.')
+
+        val matches = unitRegex.findAll(text).toList()
+        if (matches.isEmpty()) return null
+
+        // Идём с конца — последнее совпадение обычно актуальное значение
+        for (match in matches.reversed()) {
+            val valueStr = match.groupValues[1].replace(',', '.')
+            val value = valueStr.toFloatOrNull() ?: continue
+
+            // Отсекаем слишком маленькие значения (скорость изменения)
+            if (value >= 1.5f) {
+                return valueStr
+            }
         }
 
-        val numberRegex = Regex("""(\d+[.,]?\d*)""")
-        val allMatches = numberRegex.findAll(text).toList()
-        return if (allMatches.isNotEmpty()) {
-            allMatches.last().groupValues[1].replace(',', '.')
-        } else {
-            null
-        }
+        return null
     }
 }

@@ -4,7 +4,6 @@ import Toybox.Lang;
 import Toybox.WatchUi;
 import Toybox.Application.Storage;
 import Toybox.Time;
-import Toybox.Attention;
 
 class glucoseDataFieldView extends WatchUi.DataField {
 
@@ -42,7 +41,7 @@ class glucoseDataFieldView extends WatchUi.DataField {
         dc.drawText(width / 2, height / 15, Graphics.FONT_SMALL, "Glucose",
                     Graphics.TEXT_JUSTIFY_CENTER);
 
-        // === Стрелка тренда + Вибрация ===
+        // === Стрелка тренда ===
         if (prevGlucose != null && glucose != "--") {
             var current = glucose.toFloat();
             var previous = prevGlucose.toFloat();
@@ -50,9 +49,6 @@ class glucoseDataFieldView extends WatchUi.DataField {
 
             var arrow = getTrendArrow(delta);
             var arrowColor = getTrendColor(delta);
-
-            // === ВИБРАЦИЯ ===
-            checkAndVibrate(current, delta);
 
             dc.setColor(arrowColor, Graphics.COLOR_TRANSPARENT);
             dc.drawText(width / 2, height / 3 + height / 5, Graphics.FONT_SYSTEM_LARGE, arrow,
@@ -68,53 +64,6 @@ class glucoseDataFieldView extends WatchUi.DataField {
             dc.drawText(width / 2, height - height / 3, Graphics.FONT_XTINY, timeText,
                         Graphics.TEXT_JUSTIFY_CENTER);
         }
-    }
-
-    // ==================== ВИБРАЦИЯ ====================
-    function checkAndVibrate(glucose as Float, delta as Float) as Void {
-        var shouldVibrate = false;
-
-        // 1. Глюкоза ≤ 7.5 и резкое понижение
-        if (glucose <= 7.5) {
-            if ((delta < -0.5 && delta >= -0.8) || (delta < -0.8)) {
-                shouldVibrate = true;
-            }
-        }
-
-        // 2. Глюкоза < 6.0 и умеренное понижение
-        if (glucose < 6.0) {
-            if (delta <= -0.3 && delta >= -0.5) {
-                shouldVibrate = true;
-            }
-        }
-
-        // 3. Глюкоза > 13 и повышение
-        if (glucose > 13) {
-            if ((delta >= 0.3 && delta <= 0.5) || 
-                (delta > 0.5 && delta <= 0.8) || 
-                (delta > 0.8)) {
-                shouldVibrate = true;
-            }
-        }
-
-        // 4. Глюкоза > 14 — вибрация при любом тренде
-        if (glucose > 14) {
-            shouldVibrate = true;
-        }
-        if (glucose < 4.3) {
-            shouldVibrate = true;
-        }
-
-        if (shouldVibrate) {
-            triggerVibration();
-        }
-    }
-
-    function triggerVibration() as Void {
-        Attention.vibrate([
-            new Attention.VibeProfile(80, 250),
-            new Attention.VibeProfile(60, 150)
-        ]);
     }
 
     // ==================== Стрелки тренда ====================

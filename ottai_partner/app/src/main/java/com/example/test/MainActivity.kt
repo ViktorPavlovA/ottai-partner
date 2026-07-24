@@ -48,6 +48,7 @@ fun GlucoseScreen(onOpenNotificationSettings: () -> Unit) {
     val lastUpdate by GlucoseRepository.lastUpdate.collectAsStateWithLifecycle()
     val lastPackage by GlucoseRepository.lastPackage.collectAsStateWithLifecycle()
     val lastRawText by GlucoseRepository.lastRawText.collectAsStateWithLifecycle()
+    val isLogging by GlucoseRepository.isLogging.collectAsStateWithLifecycle()
 
     Scaffold(
         topBar = {
@@ -93,7 +94,31 @@ fun GlucoseScreen(onOpenNotificationSettings: () -> Unit) {
                 Text("Обновлено: $time", style = MaterialTheme.typography.bodyMedium)
             }
 
-            Spacer(modifier = Modifier.height(32.dp))
+            Spacer(modifier = Modifier.height(24.dp))
+
+            // === КНОПКА ЗАПИСИ ЛОГОВ ===
+            Button(
+                onClick = { GlucoseRepository.toggleLogging() },
+                modifier = Modifier.fillMaxWidth(),
+                colors = ButtonDefaults.buttonColors(
+                    containerColor = if (isLogging) Color(0xFFD32F2F) else MaterialTheme.colorScheme.primary
+                )
+            ) {
+                Text(
+                    if (isLogging) "⏹ Остановить запись логов" else "⏺ Начать запись логов",
+                    fontWeight = FontWeight.Bold
+                )
+            }
+
+            if (isLogging) {
+                Text(
+                    "Запись включена → log.txt",
+                    color = Color(0xFFD32F2F),
+                    style = MaterialTheme.typography.bodySmall
+                )
+            }
+
+            Spacer(modifier = Modifier.height(24.dp))
 
             // === БЛОК ОТЛАДКИ ===
             Card(

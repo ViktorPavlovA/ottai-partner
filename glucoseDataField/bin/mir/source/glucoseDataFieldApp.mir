@@ -1,209 +1,520 @@
-[ @file = "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Application,1,14,25]; ]
+[ @file = "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Application,1,14,25]; ]
 import Toybox.Application;
-[ @file = "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Lang,2,14,18]; ]
+[ @file = "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Lang,2,14,18]; ]
 import Toybox.Lang;
-[ @file = "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [WatchUi,3,14,21]; ]
+[ @file = "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [WatchUi,3,14,21]; ]
 import Toybox.WatchUi;
-[ @file = "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [Communications,4,14,28]; ]
+[ @file = "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [Communications,4,14,28]; ]
 import Toybox.Communications;
-[ @file = "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 5; @symbol_importdef<0> = [Toybox,5,7,13]; @symbol_importdef<1> = [Application,5,14,25]; @symbol_importdef<2> = [Storage,5,26,33]; ]
+[ @file = "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 5; @symbol_importdef<0> = [Toybox,5,7,13]; @symbol_importdef<1> = [Application,5,14,25]; @symbol_importdef<2> = [Storage,5,26,33]; ]
 import Toybox.Application.Storage;
-[ @file = "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 6; @symbol_importdef<0> = [Toybox,6,7,13]; @symbol_importdef<1> = [Time,6,14,18]; ]
+[ @file = "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 6; @symbol_importdef<0> = [Toybox,6,7,13]; @symbol_importdef<1> = [Time,6,14,18]; ]
 import Toybox.Time;
-[ @file = "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 8; @symbol_classdef = [glucoseDataFieldApp,8,6,25]; @symbol_extends<0> = [Application,8,34,45]; @symbol_extends<1> = [AppBase,8,46,53]; ]
+[ @file = "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 7; @symbol_importdef<0> = [Toybox,7,7,13]; @symbol_importdef<1> = [Attention,7,14,23]; ]
+import Toybox.Attention;
+[ @file = "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 9; @symbol_classdef = [glucoseDataFieldApp,9,6,25]; @symbol_extends<0> = [Application,9,34,45]; @symbol_extends<1> = [AppBase,9,46,53]; ]
 class glucoseDataFieldApp extends Application.AppBase {
-    [ @file = "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 8; ]
+    [ @file = "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 9; ]
     <init> {
     }
-    [ @file = "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 8; ]
+    [ @file = "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 9; ]
     static
     <init> {
     }
-    [ @file = "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 10; @symbol_functiondef = [initialize,10,13,23]; ]
+    [ @file = "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 11; @symbol_functiondef = [initialize,11,13,23]; ]
     function initialize() as Void {
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_10_26_12_4_start:
-[ "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 11 8 ]
-        symbol [ AppBase %tmp.2 11 8 15 ];
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_11_26_13_4_start:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 12 8 ]
+        symbol [ AppBase %tmp.2 12 8 15 ];
         %tmp.2 = getv ? :AppBase;
-        symbol [ initialize %tmp.3 11 16 26 ];
+        symbol [ initialize %tmp.3 12 16 26 ];
         %tmp.3 = getv function %tmp.2 :initialize;
         invoke %tmp.2 %tmp.3();
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_10_26_12_4_stop:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_11_26_13_4_stop:
     }
-    [ @file = "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 14; @symbol_functiondef = [onStart,14,13,20]; @symbol_param<0> = [state,14,21,26]; @symbol_param<0>_type<0> = [Dictionary,14,30,40]; ]
+    [ @file = "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 15; @symbol_functiondef = [onStart,15,13,20]; @symbol_param<0> = [state,15,21,26]; @symbol_param<0>_type<0> = [Dictionary,15,30,40]; ]
     function onStart(state as Dictionary or Null) as Void {
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_14_51_16_4_start:
-[ "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 15 8 ]
-        symbol [ Communications %tmp.1 15 8 22 ];
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_15_51_17_4_start:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 16 8 ]
+        symbol [ Communications %tmp.1 16 8 22 ];
         %tmp.1 = getm $.Toybox.Communications;
-        symbol [ registerForPhoneAppMessages %tmp.2 15 23 50 ];
+        symbol [ registerForPhoneAppMessages %tmp.2 16 23 50 ];
         %tmp.2 = getv function %tmp.1 :registerForPhoneAppMessages;
         %tmp.3 = self;
-        symbol [ method %tmp.4 15 51 57 ];
+        symbol [ method %tmp.4 16 51 57 ];
         %tmp.4 = getv function %tmp.3 :method;
         %tmp.6 = const :onPhoneMessage;
-        symbol [ onPhoneMessage %tmp.6 15 59 73 const ];
+        symbol [ onPhoneMessage %tmp.6 16 59 73 const ];
         %tmp.7 = invoke %tmp.3 %tmp.4(%tmp.6);
         invoke %tmp.1 %tmp.2(%tmp.7);
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_14_51_16_4_stop:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_15_51_17_4_stop:
     }
-    [ @file = "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 18; @symbol_functiondef = [onStop,18,13,19]; @symbol_param<0> = [state,18,20,25]; @symbol_param<0>_type<0> = [Dictionary,18,29,39]; ]
+    [ @file = "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 19; @symbol_functiondef = [onStop,19,13,19]; @symbol_param<0> = [state,19,20,25]; @symbol_param<0>_type<0> = [Dictionary,19,29,39]; ]
     function onStop(state as Dictionary or Null) as Void {
     }
-    [ @file = "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 21; @symbol_functiondef = [getInitialView,21,13,27]; @symbol_return<0> = [Views,21,34,39]; @symbol_return<1> = [Views,21,45,50]; @symbol_return<2> = [InputDelegates,21,52,66]; ]
+    [ @file = "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 22; @symbol_functiondef = [getInitialView,22,13,27]; @symbol_return<0> = [Views,22,34,39]; @symbol_return<1> = [Views,22,45,50]; @symbol_return<2> = [InputDelegates,22,52,66]; ]
     function getInitialView() as [Views] or [Views, InputDelegates] {
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_21_68_23_4_start:
-[ "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 22 8 ]
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_22_68_24_4_start:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 23 8 ]
         %tmp.1 = newa 1;
-        symbol [ glucoseDataFieldView %tmp.5 22 21 41 ];
+        symbol [ glucoseDataFieldView %tmp.5 23 21 41 ];
         %tmp.5 = getv ? :glucoseDataFieldView;
         %tmp.2 = newc %tmp.5 ();
         %tmp.6 = dup %tmp.1;
         %tmp.7 = aputv %tmp.6 0 %tmp.2;
         ret %tmp.7;
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_21_68_23_4_stop:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_22_68_24_4_stop:
     }
-    [ @file = "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 26; @symbol_functiondef = [onPhoneMessage,26,13,27]; @symbol_param<0> = [msg,26,28,31]; @symbol_param<0>_type<0> = [Communications,26,35,49]; @symbol_param<0>_type<1> = [PhoneAppMessage,26,50,65]; ]
+    [ @file = "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 27; @symbol_functiondef = [onPhoneMessage,27,13,27]; @symbol_param<0> = [msg,27,28,31]; @symbol_param<0>_type<0> = [Communications,27,35,49]; @symbol_param<0>_type<1> = [PhoneAppMessage,27,50,65]; ]
     function onPhoneMessage(msg as Communications.PhoneAppMessage) as Void {
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_26_75_44_4_start:
-[ "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 27 8 ]
-        [ "_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_26_75_44_4_start" "_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_26_75_44_4_stop" ]
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_27_75_56_4_start:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 28 8 ]
+        [ "_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_27_75_56_4_start" "_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_27_75_56_4_stop" ]
         %data.1 = local;
-        symbol [ data %data.1 27 12 16 ];
+        symbol [ data %data.1 28 12 16 ];
         %tmp.1 = lgetv %msg;
-        symbol [ msg %tmp.1 27 19 22 ];
-        symbol [ data %tmp.2 27 23 27 ];
+        symbol [ msg %tmp.1 28 19 22 ];
+        symbol [ data %tmp.2 28 23 27 ];
         %tmp.2 = getv %tmp.1 :data;
         lputv %data.1 %tmp.2;
-        symbol [ data %data.1 27 12 16 ];
-[ "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 29 8 ]
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_29_8_43_8_if_stmt:
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_29_12_29_44_begin:
+        symbol [ data %data.1 28 12 16 ];
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 30 8 ]
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_30_8_55_8_if_stmt:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_30_12_30_44_begin:
         %tmp.3 = lgetv %data.1;
-        symbol [ data %tmp.3 29 12 16 ];
+        symbol [ data %tmp.3 30 12 16 ];
         %tmp.4 = null;
         %tmp.5 = ne %tmp.3 %tmp.4;
-        bf %tmp.5 @_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_29_8_43_8_if_end;
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_29_28_29_44_true:
+        bf %tmp.5 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_30_8_55_8_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_30_28_30_44_true:
         %tmp.6 = lgetv %data.1;
-        symbol [ data %tmp.6 29 28 32 ];
+        symbol [ data %tmp.6 30 28 32 ];
         %tmp.7 = as %tmp.6 { (!Null) };
-        symbol [ Dictionary %tmp.9 29 44 54 ];
+        symbol [ Dictionary %tmp.9 30 44 54 ];
         %tmp.9 = getv ? :Dictionary;
         %tmp.10 = isa %tmp.7 %tmp.9;
         push %tmp.10;
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_29_28_29_44_end:
-        %tmp.11 = phi [%tmp.5 @_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_29_12_29_44_begin] [%tmp.10 @_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_29_28_29_44_true] [%tmp.11 @_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_29_28_29_44_end];
-        bf %tmp.11 @_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_29_8_43_8_if_end;
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_29_8_43_8_if_true:
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_29_56_43_8_start:
-[ "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 30 12 ]
-        [ "_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_29_56_43_8_start" "_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_29_56_43_8_stop" ]
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_30_28_30_44_end:
+        %tmp.11 = phi [%tmp.5 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_30_12_30_44_begin] [%tmp.10 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_30_28_30_44_true] [%tmp.11 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_30_28_30_44_end];
+        bf %tmp.11 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_30_8_55_8_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_30_8_55_8_if_true:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_30_56_55_8_start:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 31 12 ]
+        [ "_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_30_56_55_8_start" "_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_30_56_55_8_stop" ]
         %glucoseValue.2 = local;
-        symbol [ glucoseValue %glucoseValue.2 30 16 28 ];
+        symbol [ glucoseValue %glucoseValue.2 31 16 28 ];
         %tmp.12 = lgetv %data.1;
-        symbol [ data %tmp.12 30 31 35 ];
+        symbol [ data %tmp.12 31 31 35 ];
         %tmp.13 = as %tmp.12 { (Dictionary) && (!Null) };
-        symbol [ get %tmp.14 30 36 39 ];
+        symbol [ get %tmp.14 31 36 39 ];
         %tmp.14 = getv function %tmp.13 :get;
         %tmp.15 = "glucose";
         %tmp.16 = invoke %tmp.13 %tmp.14(%tmp.15);
         lputv %glucoseValue.2 %tmp.16;
-        symbol [ glucoseValue %glucoseValue.2 30 16 28 ];
-[ "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 32 12 ]
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_32_12_42_12_if_stmt:
+        symbol [ glucoseValue %glucoseValue.2 31 16 28 ];
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 33 12 ]
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_33_12_54_12_if_stmt:
         %tmp.17 = lgetv %glucoseValue.2;
-        symbol [ glucoseValue %tmp.17 32 16 28 ];
+        symbol [ glucoseValue %tmp.17 33 16 28 ];
         %tmp.18 = null;
         %tmp.19 = ne %tmp.17 %tmp.18;
-        bf %tmp.19 @_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_32_12_42_12_if_end;
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_32_12_42_12_if_true:
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_32_38_42_12_start:
-[ "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 34 16 ]
-        [ "_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_32_38_42_12_start" "_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_32_38_42_12_stop" ]
-        %prev.3 = local;
-        symbol [ prev %prev.3 34 20 24 ];
-        symbol [ Storage %tmp.20 34 27 34 ];
-        %tmp.20 = getm $.Toybox.Application.Storage;
-        symbol [ getValue %tmp.21 34 35 43 ];
-        %tmp.21 = getv function %tmp.20 :getValue;
-        %tmp.22 = "glucose";
-        %tmp.23 = invoke %tmp.20 %tmp.21(%tmp.22);
-        lputv %prev.3 %tmp.23;
-        symbol [ prev %prev.3 34 20 24 ];
-[ "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 35 16 ]
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_35_16_37_16_if_stmt:
-        %tmp.24 = lgetv %prev.3;
-        symbol [ prev %tmp.24 35 20 24 ];
-        %tmp.25 = null;
-        %tmp.26 = ne %tmp.24 %tmp.25;
-        bf %tmp.26 @_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_35_16_37_16_if_end;
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_35_16_37_16_if_true:
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_35_34_37_16_start:
-[ "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 36 20 ]
-        symbol [ Storage %tmp.27 36 20 27 ];
-        %tmp.27 = getm $.Toybox.Application.Storage;
-        symbol [ setValue %tmp.28 36 28 36 ];
-        %tmp.28 = getv function %tmp.27 :setValue;
-        %tmp.29 = "prevGlucose";
-        %tmp.30 = lgetv %prev.3;
-        symbol [ prev %tmp.30 36 52 56 ];
-        %tmp.31 = as %tmp.30 { (!Null) };
-        invoke %tmp.27 %tmp.28(%tmp.29, %tmp.31);
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_35_34_37_16_stop:
-        goto @_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_35_16_37_16_if_end;
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_35_16_37_16_if_end:
-[ "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 40 16 ]
-        symbol [ Storage %tmp.32 40 16 23 ];
-        %tmp.32 = getm $.Toybox.Application.Storage;
-        symbol [ setValue %tmp.33 40 24 32 ];
-        %tmp.33 = getv function %tmp.32 :setValue;
-        %tmp.34 = "glucose";
-        %tmp.35 = lgetv %glucoseValue.2;
-        symbol [ glucoseValue %tmp.35 40 44 56 ];
-        %tmp.36 = as %tmp.35 { (!Null) };
-        symbol [ toString %tmp.37 40 57 65 ];
-        %tmp.37 = getv function %tmp.36 :toString;
-        %tmp.38 = invoke %tmp.36 %tmp.37();
-        invoke %tmp.32 %tmp.33(%tmp.34, %tmp.38);
-[ "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 41 16 ]
-        symbol [ Storage %tmp.39 41 16 23 ];
-        %tmp.39 = getm $.Toybox.Application.Storage;
-        symbol [ setValue %tmp.40 41 24 32 ];
-        %tmp.40 = getv function %tmp.39 :setValue;
-        %tmp.41 = "lastUpdate";
-        symbol [ Time %tmp.42 41 47 51 ];
-        %tmp.42 = getm $.Toybox.Time;
-        symbol [ now %tmp.43 41 52 55 ];
-        %tmp.43 = getv function %tmp.42 :now;
-        %tmp.44 = invoke %tmp.42 %tmp.43();
-        symbol [ value %tmp.45 41 58 63 ];
-        %tmp.45 = getv function %tmp.44 :value;
-        %tmp.46 = invoke %tmp.44 %tmp.45();
-        invoke %tmp.39 %tmp.40(%tmp.41, %tmp.46);
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_32_38_42_12_stop:
-        goto @_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_32_12_42_12_if_end;
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_32_12_42_12_if_end:
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_29_56_43_8_stop:
-        goto @_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_29_8_43_8_if_end;
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_29_8_43_8_if_end:
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_26_75_44_4_stop:
+        bf %tmp.19 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_33_12_54_12_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_33_12_54_12_if_true:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_33_38_54_12_start:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 34 16 ]
+        [ "_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_33_38_54_12_start" "_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_33_38_54_12_stop" ]
+        %newGlucose.3 = local;
+        symbol [ newGlucose %newGlucose.3 34 20 30 ];
+        %tmp.20 = lgetv %glucoseValue.2;
+        symbol [ glucoseValue %tmp.20 34 33 45 ];
+        %tmp.21 = as %tmp.20 { (!Null) };
+        symbol [ toString %tmp.22 34 46 54 ];
+        %tmp.22 = getv function %tmp.21 :toString;
+        %tmp.23 = invoke %tmp.21 %tmp.22();
+        lputv %newGlucose.3 %tmp.23;
+        symbol [ newGlucose %newGlucose.3 34 20 30 ];
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 35 16 ]
+        [ "_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_33_38_54_12_start" "_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_33_38_54_12_stop" ]
+        %prev.4 = local;
+        symbol [ prev %prev.4 35 20 24 ];
+        symbol [ Storage %tmp.24 35 27 34 ];
+        %tmp.24 = getm $.Toybox.Application.Storage;
+        symbol [ getValue %tmp.25 35 35 43 ];
+        %tmp.25 = getv function %tmp.24 :getValue;
+        %tmp.26 = "glucose";
+        %tmp.27 = invoke %tmp.24 %tmp.25(%tmp.26);
+        lputv %prev.4 %tmp.27;
+        symbol [ prev %prev.4 35 20 24 ];
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 38 16 ]
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_38_16_40_16_if_stmt:
+        %tmp.28 = lgetv %prev.4;
+        symbol [ prev %tmp.28 38 20 24 ];
+        %tmp.29 = null;
+        %tmp.30 = ne %tmp.28 %tmp.29;
+        bf %tmp.30 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_38_16_40_16_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_38_16_40_16_if_true:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_38_34_40_16_start:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 39 20 ]
+        symbol [ Storage %tmp.31 39 20 27 ];
+        %tmp.31 = getm $.Toybox.Application.Storage;
+        symbol [ setValue %tmp.32 39 28 36 ];
+        %tmp.32 = getv function %tmp.31 :setValue;
+        %tmp.33 = "prevGlucose";
+        %tmp.34 = lgetv %prev.4;
+        symbol [ prev %tmp.34 39 52 56 ];
+        %tmp.35 = as %tmp.34 { (!Null) };
+        invoke %tmp.31 %tmp.32(%tmp.33, %tmp.35);
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_38_34_40_16_stop:
+        goto @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_38_16_40_16_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_38_16_40_16_if_end:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 43 16 ]
+        symbol [ Storage %tmp.36 43 16 23 ];
+        %tmp.36 = getm $.Toybox.Application.Storage;
+        symbol [ setValue %tmp.37 43 24 32 ];
+        %tmp.37 = getv function %tmp.36 :setValue;
+        %tmp.38 = "glucose";
+        %tmp.39 = lgetv %newGlucose.3;
+        symbol [ newGlucose %tmp.39 43 44 54 ];
+        invoke %tmp.36 %tmp.37(%tmp.38, %tmp.39);
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 44 16 ]
+        symbol [ Storage %tmp.40 44 16 23 ];
+        %tmp.40 = getm $.Toybox.Application.Storage;
+        symbol [ setValue %tmp.41 44 24 32 ];
+        %tmp.41 = getv function %tmp.40 :setValue;
+        %tmp.42 = "lastUpdate";
+        symbol [ Time %tmp.43 44 47 51 ];
+        %tmp.43 = getm $.Toybox.Time;
+        symbol [ now %tmp.44 44 52 55 ];
+        %tmp.44 = getv function %tmp.43 :now;
+        %tmp.45 = invoke %tmp.43 %tmp.44();
+        symbol [ value %tmp.46 44 58 63 ];
+        %tmp.46 = getv function %tmp.45 :value;
+        %tmp.47 = invoke %tmp.45 %tmp.46();
+        invoke %tmp.40 %tmp.41(%tmp.42, %tmp.47);
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 47 16 ]
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_47_16_53_16_if_stmt:
+        %tmp.48 = lgetv %prev.4;
+        symbol [ prev %tmp.48 47 20 24 ];
+        %tmp.49 = null;
+        %tmp.50 = ne %tmp.48 %tmp.49;
+        bf %tmp.50 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_47_16_53_16_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_47_16_53_16_if_true:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_47_34_53_16_start:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 48 20 ]
+        [ "_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_47_34_53_16_start" "_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_47_34_53_16_stop" ]
+        %current.5 = local;
+        symbol [ current %current.5 48 24 31 ];
+        %tmp.51 = lgetv %newGlucose.3;
+        symbol [ newGlucose %tmp.51 48 34 44 ];
+        symbol [ toFloat %tmp.52 48 45 52 ];
+        %tmp.52 = getv function %tmp.51 :toFloat;
+        %tmp.53 = invoke %tmp.51 %tmp.52();
+        lputv %current.5 %tmp.53;
+        symbol [ current %current.5 48 24 31 ];
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 49 20 ]
+        [ "_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_47_34_53_16_start" "_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_47_34_53_16_stop" ]
+        %previous.6 = local;
+        symbol [ previous %previous.6 49 24 32 ];
+        %tmp.54 = lgetv %prev.4;
+        symbol [ prev %tmp.54 49 35 39 ];
+        %tmp.55 = as %tmp.54 { (!Null) };
+        symbol [ toString %tmp.56 49 40 48 ];
+        %tmp.56 = getv function %tmp.55 :toString;
+        %tmp.57 = invoke %tmp.55 %tmp.56();
+        symbol [ toFloat %tmp.58 49 51 58 ];
+        %tmp.58 = getv function %tmp.57 :toFloat;
+        %tmp.59 = invoke %tmp.57 %tmp.58();
+        lputv %previous.6 %tmp.59;
+        symbol [ previous %previous.6 49 24 32 ];
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 50 20 ]
+        [ "_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_47_34_53_16_start" "_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_47_34_53_16_stop" ]
+        %delta.7 = local;
+        symbol [ delta %delta.7 50 24 29 ];
+        %tmp.60 = lgetv %current.5;
+        symbol [ current %tmp.60 50 32 39 ];
+        %tmp.61 = lgetv %previous.6;
+        symbol [ previous %tmp.61 50 42 50 ];
+        %tmp.62 = sub %tmp.60 %tmp.61;
+        lputv %delta.7 %tmp.62;
+        symbol [ delta %delta.7 50 24 29 ];
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 52 20 ]
+        %tmp.63 = self;
+        symbol [ checkAndVibrate %tmp.64 52 20 35 ];
+        %tmp.64 = getv function %tmp.63 :checkAndVibrate;
+        %tmp.65 = lgetv %current.5;
+        symbol [ current %tmp.65 52 36 43 ];
+        %tmp.66 = lgetv %delta.7;
+        symbol [ delta %tmp.66 52 45 50 ];
+        invoke %tmp.63 %tmp.64(%tmp.65, %tmp.66);
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_47_34_53_16_stop:
+        goto @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_47_16_53_16_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_47_16_53_16_if_end:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_33_38_54_12_stop:
+        goto @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_33_12_54_12_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_33_12_54_12_if_end:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_30_56_55_8_stop:
+        goto @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_30_8_55_8_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_30_8_55_8_if_end:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_27_75_56_4_stop:
+    }
+    [ @file = "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 59; @symbol_functiondef = [checkAndVibrate,59,13,28]; @symbol_param<0> = [glucose,59,29,36]; @symbol_param<0>_type<0> = [Float,59,40,45]; @symbol_param<1> = [delta,59,47,52]; @symbol_param<1>_type<0> = [Float,59,56,61]; ]
+    function checkAndVibrate(glucose as Float, delta as Float) as Void {
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_59_71_98_4_start:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 60 8 ]
+        [ "_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_59_71_98_4_start" "_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_59_71_98_4_stop" ]
+        %shouldVibrate.1 = local;
+        symbol [ shouldVibrate %shouldVibrate.1 60 12 25 ];
+        %tmp.1 = false;
+        lputv %shouldVibrate.1 %tmp.1;
+        symbol [ shouldVibrate %shouldVibrate.1 60 12 25 ];
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 63 8 ]
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_63_8_67_8_if_stmt:
+        %tmp.2 = lgetv %glucose;
+        symbol [ glucose %tmp.2 63 12 19 ];
+        %tmp.3 = 7.5;
+        %tmp.4 = lte %tmp.2 %tmp.3;
+        bf %tmp.4 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_63_8_67_8_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_63_8_67_8_if_true:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_63_28_67_8_start:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 64 12 ]
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_64_12_66_12_if_stmt:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_64_16_64_64_begin:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_64_17_64_43_begin:
+        %tmp.5 = lgetv %delta;
+        symbol [ delta %tmp.5 64 17 22 ];
+        %tmp.6 = -0.5;
+        %tmp.7 = lt %tmp.5 %tmp.6;
+        bf %tmp.7 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_64_51_64_64_false;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_64_33_64_43_true:
+        %tmp.8 = lgetv %delta;
+        symbol [ delta %tmp.8 64 33 38 ];
+        %tmp.9 = -0.8;
+        %tmp.10 = gte %tmp.8 %tmp.9;
+        push %tmp.10;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_64_33_64_43_end:
+        %tmp.11 = phi [%tmp.7 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_64_17_64_43_begin] [%tmp.10 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_64_33_64_43_true] [%tmp.11 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_64_33_64_43_end];
+        bt %tmp.11 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_64_12_66_12_if_true;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_64_51_64_64_false:
+        %tmp.12 = lgetv %delta;
+        symbol [ delta %tmp.12 64 52 57 ];
+        %tmp.13 = -0.8;
+        %tmp.14 = lt %tmp.12 %tmp.13;
+        push %tmp.14;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_64_51_64_64_end:
+        %tmp.15 = phi [%tmp.11 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_64_16_64_64_begin] [%tmp.14 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_64_51_64_64_false] [%tmp.15 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_64_51_64_64_end];
+        bf %tmp.15 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_64_12_66_12_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_64_12_66_12_if_true:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_64_67_66_12_start:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 65 16 ]
+        %tmp.16 = true;
+        lputv %shouldVibrate.1 %tmp.16;
+        symbol [ shouldVibrate %shouldVibrate.1 65 16 29 ];
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_64_67_66_12_stop:
+        goto @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_64_12_66_12_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_64_12_66_12_if_end:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_63_28_67_8_stop:
+        goto @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_63_8_67_8_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_63_8_67_8_if_end:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 70 8 ]
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_70_8_74_8_if_stmt:
+        %tmp.17 = lgetv %glucose;
+        symbol [ glucose %tmp.17 70 12 19 ];
+        %tmp.18 = 6.0;
+        %tmp.19 = lt %tmp.17 %tmp.18;
+        bf %tmp.19 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_70_8_74_8_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_70_8_74_8_if_true:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_70_27_74_8_start:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 71 12 ]
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_71_12_73_12_if_stmt:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_71_16_71_43_begin:
+        %tmp.20 = lgetv %delta;
+        symbol [ delta %tmp.20 71 16 21 ];
+        %tmp.21 = -0.3;
+        %tmp.22 = lte %tmp.20 %tmp.21;
+        bf %tmp.22 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_71_12_73_12_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_71_33_71_43_true:
+        %tmp.23 = lgetv %delta;
+        symbol [ delta %tmp.23 71 33 38 ];
+        %tmp.24 = -0.5;
+        %tmp.25 = gte %tmp.23 %tmp.24;
+        push %tmp.25;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_71_33_71_43_end:
+        %tmp.26 = phi [%tmp.22 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_71_16_71_43_begin] [%tmp.25 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_71_33_71_43_true] [%tmp.26 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_71_33_71_43_end];
+        bf %tmp.26 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_71_12_73_12_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_71_12_73_12_if_true:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_71_48_73_12_start:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 72 16 ]
+        %tmp.27 = true;
+        lputv %shouldVibrate.1 %tmp.27;
+        symbol [ shouldVibrate %shouldVibrate.1 72 16 29 ];
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_71_48_73_12_stop:
+        goto @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_71_12_73_12_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_71_12_73_12_if_end:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_70_27_74_8_stop:
+        goto @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_70_8_74_8_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_70_8_74_8_if_end:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 77 8 ]
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_77_8_83_8_if_stmt:
+        %tmp.28 = lgetv %glucose;
+        symbol [ glucose %tmp.28 77 12 19 ];
+        %tmp.29 = 13;
+        %tmp.30 = gt %tmp.28 %tmp.29;
+        bf %tmp.30 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_77_8_83_8_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_77_8_83_8_if_true:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_77_26_83_8_start:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 78 12 ]
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_78_12_82_12_if_stmt:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_78_16_80_28_begin:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_78_16_79_44_begin:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_78_17_78_42_begin:
+        %tmp.31 = lgetv %delta;
+        symbol [ delta %tmp.31 78 17 22 ];
+        %tmp.32 = 0.3;
+        %tmp.33 = gte %tmp.31 %tmp.32;
+        bf %tmp.33 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_79_16_79_44_false;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_78_33_78_42_true:
+        %tmp.34 = lgetv %delta;
+        symbol [ delta %tmp.34 78 33 38 ];
+        %tmp.35 = 0.5;
+        %tmp.36 = lte %tmp.34 %tmp.35;
+        push %tmp.36;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_78_33_78_42_end:
+        %tmp.37 = phi [%tmp.33 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_78_17_78_42_begin] [%tmp.36 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_78_33_78_42_true] [%tmp.37 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_78_33_78_42_end];
+        bt %tmp.37 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_78_12_82_12_if_true;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_79_16_79_44_false:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_79_17_79_41_begin:
+        %tmp.38 = lgetv %delta;
+        symbol [ delta %tmp.38 79 17 22 ];
+        %tmp.39 = 0.5;
+        %tmp.40 = gt %tmp.38 %tmp.39;
+        bf %tmp.40 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_80_16_80_28_false;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_79_32_79_41_true:
+        %tmp.41 = lgetv %delta;
+        symbol [ delta %tmp.41 79 32 37 ];
+        %tmp.42 = 0.8;
+        %tmp.43 = lte %tmp.41 %tmp.42;
+        push %tmp.43;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_79_32_79_41_end:
+        %tmp.44 = phi [%tmp.40 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_79_17_79_41_begin] [%tmp.43 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_79_32_79_41_true] [%tmp.44 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_79_32_79_41_end];
+        push %tmp.44;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_79_16_79_44_end:
+        %tmp.45 = phi [%tmp.37 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_78_16_79_44_begin] [%tmp.44 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_79_16_79_44_false] [%tmp.45 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_79_16_79_44_end];
+        bt %tmp.45 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_78_12_82_12_if_true;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_80_16_80_28_false:
+        %tmp.46 = lgetv %delta;
+        symbol [ delta %tmp.46 80 17 22 ];
+        %tmp.47 = 0.8;
+        %tmp.48 = gt %tmp.46 %tmp.47;
+        push %tmp.48;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_80_16_80_28_end:
+        %tmp.49 = phi [%tmp.45 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_78_16_80_28_begin] [%tmp.48 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_80_16_80_28_false] [%tmp.49 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_80_16_80_28_end];
+        bf %tmp.49 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_78_12_82_12_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_78_12_82_12_if_true:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_80_31_82_12_start:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 81 16 ]
+        %tmp.50 = true;
+        lputv %shouldVibrate.1 %tmp.50;
+        symbol [ shouldVibrate %shouldVibrate.1 81 16 29 ];
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_80_31_82_12_stop:
+        goto @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_78_12_82_12_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_78_12_82_12_if_end:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_77_26_83_8_stop:
+        goto @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_77_8_83_8_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_77_8_83_8_if_end:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 86 8 ]
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_86_8_88_8_if_stmt:
+        %tmp.51 = lgetv %glucose;
+        symbol [ glucose %tmp.51 86 12 19 ];
+        %tmp.52 = 14;
+        %tmp.53 = gt %tmp.51 %tmp.52;
+        bf %tmp.53 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_86_8_88_8_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_86_8_88_8_if_true:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_86_26_88_8_start:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 87 12 ]
+        %tmp.54 = true;
+        lputv %shouldVibrate.1 %tmp.54;
+        symbol [ shouldVibrate %shouldVibrate.1 87 12 25 ];
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_86_26_88_8_stop:
+        goto @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_86_8_88_8_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_86_8_88_8_if_end:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 91 8 ]
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_91_8_93_8_if_stmt:
+        %tmp.55 = lgetv %glucose;
+        symbol [ glucose %tmp.55 91 12 19 ];
+        %tmp.56 = 4.3;
+        %tmp.57 = lt %tmp.55 %tmp.56;
+        bf %tmp.57 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_91_8_93_8_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_91_8_93_8_if_true:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_91_27_93_8_start:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 92 12 ]
+        %tmp.58 = true;
+        lputv %shouldVibrate.1 %tmp.58;
+        symbol [ shouldVibrate %shouldVibrate.1 92 12 25 ];
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_91_27_93_8_stop:
+        goto @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_91_8_93_8_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_91_8_93_8_if_end:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 95 8 ]
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_95_8_97_8_if_stmt:
+        %tmp.59 = lgetv %shouldVibrate.1;
+        symbol [ shouldVibrate %tmp.59 95 12 25 ];
+        bf %tmp.59 @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_95_8_97_8_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_95_8_97_8_if_true:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_95_27_97_8_start:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 96 12 ]
+        %tmp.60 = self;
+        symbol [ triggerVibration %tmp.61 96 12 28 ];
+        %tmp.61 = getv function %tmp.60 :triggerVibration;
+        invoke %tmp.60 %tmp.61();
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_95_27_97_8_stop:
+        goto @_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_95_8_97_8_if_end;
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_95_8_97_8_if_end:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_59_71_98_4_stop:
+    }
+    [ @file = "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 100; @symbol_functiondef = [triggerVibration,100,13,29]; ]
+    function triggerVibration() as Void {
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_100_40_105_4_start:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 101 8 ]
+        symbol [ Attention %tmp.1 101 8 17 ];
+        %tmp.1 = getm $.Toybox.Attention;
+        symbol [ vibrate %tmp.2 101 18 25 ];
+        %tmp.2 = getv function %tmp.1 :vibrate;
+        %tmp.3 = newa 2;
+        symbol [ Attention %tmp.6 102 16 25 ];
+        %tmp.6 = getm $.Toybox.Attention;
+        symbol [ VibeProfile %tmp.7 102 26 37 ];
+        %tmp.7 = getv function ? %tmp.6 :VibeProfile;
+        %tmp.8 = 80;
+        %tmp.9 = 250;
+        %tmp.4 = newc %tmp.7 (%tmp.8, %tmp.9);
+        %tmp.10 = dup %tmp.3;
+        %tmp.11 = aputv %tmp.10 0 %tmp.4;
+        symbol [ Attention %tmp.14 103 16 25 ];
+        %tmp.14 = getm $.Toybox.Attention;
+        symbol [ VibeProfile %tmp.15 103 26 37 ];
+        %tmp.15 = getv function ? %tmp.14 :VibeProfile;
+        %tmp.16 = 60;
+        %tmp.17 = 150;
+        %tmp.12 = newc %tmp.15 (%tmp.16, %tmp.17);
+        %tmp.18 = dup %tmp.11;
+        %tmp.19 = aputv %tmp.18 1 %tmp.12;
+        invoke %tmp.1 %tmp.2(%tmp.19);
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_100_40_105_4_stop:
     }
 }
-[ @file = "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 47; @symbol_functiondef = [getApp,47,9,15]; @symbol_return<0> = [glucoseDataFieldApp,47,21,40]; ]
+[ @file = "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 108; @symbol_functiondef = [getApp,108,9,15]; @symbol_return<0> = [glucoseDataFieldApp,108,21,40]; ]
 function getApp() as glucoseDataFieldApp {
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_47_41_49_0_start:
-[ "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 48 4 ]
-    symbol [ Application %tmp.1 48 11 22 ];
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_108_41_110_0_start:
+[ "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc" 109 4 ]
+    symbol [ Application %tmp.1 109 11 22 ];
     %tmp.1 = getm $.Toybox.Application;
-    symbol [ getApp %tmp.2 48 23 29 ];
+    symbol [ getApp %tmp.2 109 23 29 ];
     %tmp.2 = getv function %tmp.1 :getApp;
     %tmp.3 = invoke %tmp.1 %tmp.2();
     %tmp.4 = as %tmp.3 glucoseDataFieldApp;
-    symbol [ glucoseDataFieldApp %tmp.4 48 35 54 ];
+    symbol [ glucoseDataFieldApp %tmp.4 109 35 54 ];
     ret %tmp.4;
-_home_techtrans_git_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_47_41_49_0_stop:
+_home_vi_Desktop_project_ottai_partner_glucoseDataField_source_glucoseDataFieldApp_mc_108_41_110_0_stop:
 }
-[ @file = "/home/techtrans/git/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 1; ]
+[ @file = "/home/vi/Desktop/project/ottai-partner/glucoseDataField/source/glucoseDataFieldApp.mc"; @line = 1; ]
 <init> {
 }
